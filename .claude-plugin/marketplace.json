@@ -1,0 +1,13 @@
+{
+  "name": "product-dev-os-local",
+  "owner": {
+    "name": "vladamon",
+    "url": "https://github.com/vladamon/product-dev-os"
+  },
+  "plugins": [
+    {
+      "name": "product",
+      "source": "./"
+    }
+  ]
+}

@@ -376,35 +376,26 @@ The important principle: use them as ingredients, not religion. The cookbook app
 
 ## Installation
 
-Product OS is installed as a **Claude Code plugin** — a local directory that Claude Code loads automatically in every session. There is no package manager, no npm install, no binary. You clone the repo once and point Claude Code at it.
+Product OS is installed as a **Claude Code plugin** — a local directory that Claude Code loads automatically in every session. There is no package manager, no npm install, no binary. You clone the repo once and register it with the Claude Code CLI.
 
 **Prerequisite:** [Claude Code](https://claude.ai/code) installed and working.
 
-### Step 1: Clone the repo
-
-Clone it somewhere permanent on your machine. A good location is alongside other tools you keep globally:
+### Three commands
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/product-dev-os.git ~/tools/product-dev-os
+# 1. Clone to a permanent location
+git clone https://github.com/vladamon/product-dev-os.git ~/tools/product-dev-os
+
+# 2. Register as a marketplace
+claude plugins marketplace add ~/tools/product-dev-os
+
+# 3. Install the plugin
+claude plugins install product@product-dev-os-local
 ```
 
-Or wherever you prefer — the path just needs to be stable.
+Use the absolute path to where you cloned the repo. `~/tools/product-dev-os` is just a suggestion — any stable path works.
 
-### Step 2: Register it as a global plugin
-
-Open (or create) `~/.claude/settings.json` and add the repo path to the `plugins` array:
-
-```json
-{
-  "plugins": [
-    "/Users/YOUR_USERNAME/tools/product-dev-os"
-  ]
-}
-```
-
-Use the absolute path to where you cloned the repo. If `settings.json` doesn't exist yet, create it with that content.
-
-### Step 3: Verify
+### Verify
 
 Open any project in Claude Code and type:
 
@@ -412,9 +403,7 @@ Open any project in Claude Code and type:
 product:next
 ```
 
-Claude should respond with a product status report (or a message that no artifacts exist yet). If it does, the plugin is loaded and all `product:*` skills are available.
-
-### That's it
+Claude should respond with a product status report (or a message that no artifacts exist yet). If it does, all `product:*` skills are available.
 
 All 9 skills are now available in every repo you open — no per-project setup required. Artifacts always land in the current project's `docs/` folder, so the plugin stays global while the output stays local.
 
@@ -422,14 +411,12 @@ All 9 skills are now available in every repo you open — no per-project setup r
 
 ### Local installation (project-scoped)
 
-If you want the skills available only in a specific project rather than globally, create a `.claude/settings.json` file in that project's root instead:
+If you want the skills available only in a specific project, run the same commands but add `--scope project` to the install step:
 
-```json
-{
-  "plugins": [
-    "/Users/YOUR_USERNAME/tools/product-dev-os"
-  ]
-}
+```bash
+git clone https://github.com/vladamon/product-dev-os.git ~/tools/product-dev-os
+claude plugins marketplace add ~/tools/product-dev-os
+claude plugins install product@product-dev-os-local --scope project
 ```
 
 Claude Code merges project-level and global settings, so both approaches can coexist.
@@ -441,8 +428,7 @@ Claude Code merges project-level and global settings, so both approaches can coe
 To get the latest recipes and skills:
 
 ```bash
-cd ~/tools/product-dev-os
-git pull
+cd ~/tools/product-dev-os && git pull
 ```
 
 No restart needed — Claude Code reads plugin files on each invocation.
