@@ -1,6 +1,6 @@
 ---
 name: model
-description: "the user invokes `/product:model` or asks to formalize the product model, objects, glossary, or information architecture"
+description: "the user explicitly invokes `/product:model` (with the `product:` prefix) or asks to formalize the product model, objects, glossary, or information architecture. NEVER invoke for `/model` alone — that is Claude Code's built-in model-switcher command and must never trigger this skill."
 tools: Read, Bash, Glob, Grep, Write, Edit
 ---
 
@@ -11,6 +11,10 @@ tools: Read, Bash, Glob, Grep, Write, Edit
 ---
 
 # product:model — Product Definition
+
+> **IMPORTANT — do NOT confuse with `/model`.**
+> `/model` is Claude Code's built-in command for switching AI models. It must never trigger this skill.
+> This skill activates **only** for `/product:model` (explicit namespace prefix required) or natural-language requests about formalizing the product model, objects, glossary, or IA.
 
 Use this skill when the user invokes `/product:model` or asks to formalize the product model, objects, glossary, or information architecture.
 
