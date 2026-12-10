@@ -1,7 +1,7 @@
 # Step 1 — IDs and evidence ladder
 
-Reconciliation of `../doctrine.md` (NotebookLM report, 2026-12-10) with the OS. Working draft: decisions here
-are proposals until the decision note (step 5) records them.
+Reconciliation of `../doctrine.md` (NotebookLM report, 2026-12-10) with the OS. Working draft; the two adopted
+decisions (L5 qualifier, POST scope) are marked, and the decision note (step 5) records them.
 
 ## 1. IDs
 
@@ -64,10 +64,10 @@ claim**, and two of them are not customer evidence at all. So the mapping goes i
 | E4 Costly customer action | staging access, team time on an evaluation, security review started, internal business case written | **L5 `commit`.** Same family as recipe 30's "data handed over, decision-maker calendar time". Must be verifiable (invite, access granted, document shared); reported only → L3. |
 | E5 Executed commercial outcome | signed contract, budget transfer, production telemetry | Contract / budget → **L5 `paid`**. Production telemetry is usage, not commitment → **L4**, measured through `product:measure`. |
 
-**Proposed: L5 gets a qualifier, `commit` or `paid`.** The doctrine separates E4 from E5 because enterprise pilots
+**Adopted 2026-12-10: L5 gets a qualifier, `commit` or `paid`.** The doctrine separates E4 from E5 because enterprise pilots
 stall: access granted is not money moved. Recipe 30's L5 already lists both kinds, so the qualifier names a split that
-is there instead of adding an L6. Field discovery is unaffected (it can keep writing plain L5). *Needs your yes —
-it touches recipe 30 when the rulebook lands.*
+is there instead of adding an L6. Field discovery is unaffected (it can keep writing plain L5). Recipe 30 §3 gets
+the qualifier when the enterprise rulebook lands (step 5).
 
 **Two things that aren't on any ladder:**
 - **Internal product evidence** (lab benchmark, automated test suite, spike) → feasibility evidence, as recipe 30's
@@ -79,7 +79,7 @@ it touches recipe 30 when the rulebook lands.*
 
 Recipe 30 tags each item `PRE` or `POST` pitch and keeps `POST` items out of problem validation (DOC-RULE-26/28).
 Seven enterprise rules (ENT-RULE-22…26, and parts of 13 and 15) collect evidence *during* a pitch by design: that is
-how a sales narrative or a positioning gets tested. Proposed rule for step 3:
+how a sales narrative or a positioning gets tested. Adopted 2026-12-10 (written into recipe 30 in step 5):
 
 > `POST` evidence can validate a **narrative or positioning** hypothesis. It never validates a **problem** hypothesis.
 > Praise after a pitch stays L0 in both cases.

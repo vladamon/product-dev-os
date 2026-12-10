@@ -1,0 +1,647 @@
+{
+ "books": [
+  "20",
+  "21",
+  "22"
+ ],
+ "verdicts": [
+  {
+   "rule": "ENT-RULE-02",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 388,
+   "quote": "What must be abandoned to pursue this strategy?",
+   "note": "Only a researcher question (writer's operationalization per line 39); book content does not discuss an exclusion register."
+  },
+  {
+   "rule": "ENT-RULE-06",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2094,
+   "quote": "The decision framework must use hard evidence gates before comparative scoring.",
+   "note": "Non-compensatory gating appears only in the writer's decision framework, and applies to category hypotheses, not beachhead segments."
+  },
+  {
+   "rule": "ENT-RULE-07",
+   "book": "20",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 483,
+   "quote": "Category narratives contrast an established approach with an alternative approach enabled by changing conditions.",
+   "note": "Old way vs new way contrasts against the current approach; book does not specify status-quo baseline over named vendors."
+  },
+  {
+   "rule": "ENT-RULE-09",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 703,
+   "quote": "Classify claims as demonstrated, customer-validated, benchmarked, planned or speculative. Reject unsupported claims from customer-facing materials.",
+   "note": "PB-014 is CS/HX origin; claim-maturity classification is harness implementation."
+  },
+  {
+   "rule": "ENT-RULE-10",
+   "book": "20",
+   "verdict": "contradicts",
+   "passage_kind": "book_cautious",
+   "line": 1123,
+   "quote": "| Strategic starting point | Significant problem or market opportunity | Actual competitive alternatives |",
+   "note": "Play Bigger starts from the problem and defines the category before POV (4.2); Dunford's alternatives-first order is the extension's choice (CD-R003, AD origin). Writer's comparison, so cautious."
+  },
+  {
+   "rule": "ENT-RULE-11",
+   "book": "20",
+   "verdict": "contradicts",
+   "passage_kind": "book_cautious",
+   "line": 21,
+   "quote": "Its most dangerous contribution, if adopted uncritically, is the implication that creating and dominating a new category is inherently superior to competing within an existing one.",
+   "note": "Book favors category creation; the existing-category default and creation gates (11.2, PB-026) are AD/HX extensions. 18-24 month runway threshold appears nowhere."
+  },
+  {
+   "rule": "ENT-RULE-12",
+   "book": "20",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 294,
+   "quote": "A category thesis becomes more compelling when it explains why existing approaches are becoming inadequate because of changes outside the company.",
+   "note": "PB-004 (PB, CS) uses external change as why-now context; book does not prohibit claiming trends as differentiation."
+  },
+  {
+   "rule": "ENT-RULE-13",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2357,
+   "quote": "Our offering is relevant because [differentiated capabilities],",
+   "note": "Capability-to-outcome-to-proof appears only in the writer's POV protocol template; no feature-to-economic-value chain in book content."
+  },
+  {
+   "rule": "ENT-RULE-16",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2427,
+   "quote": "Conduct discovery before exposing customers to the proposed category terminology.",
+   "note": "Unprimed discovery is a writer-proposed experiment; no two-mode interaction separation in book content."
+  },
+  {
+   "rule": "ENT-RULE-17",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 246,
+   "quote": "What would happen if nothing changed?",
+   "note": "Researcher question only; template field cost_of_inaction (line 1977) also extension. No quantified cost-of-inaction in book content."
+  },
+  {
+   "rule": "ENT-RULE-18",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1055,
+   "quote": "Recognition, understanding, urgency, adoption and purchasing are separate outcomes and must be measured independently.",
+   "note": "PB-025 is CS/HX origin. Note doctrine cites PB-01 (Problem Before Category) for this rule, which does not address implied vs explicit needs."
+  },
+  {
+   "rule": "ENT-RULE-19",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 839,
+   "quote": "confusing developer enthusiasm with enterprise purchasing intent.",
+   "note": "Failure mode of PB-018 (CS/HX origin)."
+  },
+  {
+   "rule": "ENT-RULE-22",
+   "book": "20",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 531,
+   "quote": "A persuasive POV should remain valuable even before introducing the company's product.",
+   "note": "PB-010 (PB): POV centers the customer's world before the product. The strict 5-stage sequence is not in the book; closest sequence is the writer's POV protocol (12.3)."
+  },
+  {
+   "rule": "ENT-RULE-23",
+   "book": "20",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 749,
+   "quote": "Reframing changes the customer's understanding of the problem or the criteria by which solutions should be evaluated.",
+   "note": "PB-016 is PB/HX origin. Supports reframing buyer understanding; not the Challenger 'commercial insight' or hidden-cost framing."
+  },
+  {
+   "rule": "ENT-RULE-24",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 689,
+   "quote": "should demonstrate measurable improvements in incident investigation, failure detection or operational recovery rather than rely solely on sophisticated dashboards.",
+   "note": "PB-014 is CS/HX origin and about category credibility, not demo structure; weak match."
+  },
+  {
+   "rule": "ENT-RULE-25",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 997,
+   "quote": "Contradicting: Temporary traffic spikes without sustained demand or commercial progress.",
+   "note": "Observable-evidence lines are the writer's; book content does not compare live sales tests with digital metrics."
+  },
+  {
+   "rule": "ENT-RULE-26",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1064,
+   "quote": "Contradicting: Positive interview reactions without subsequent organizational action.",
+   "note": "PB-025 is CS/HX origin; resource-commitment ladder (8.6) is labelled a harness heuristic."
+  },
+  {
+   "rule": "ENT-RULE-27",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1854,
+   "quote": "Preserve contradictory evidence and internal dissent.",
+   "note": "CD-R028 is HX origin; book content (6.5) leans the other way toward market conditioning."
+  },
+  {
+   "rule": "ENT-RULE-28",
+   "book": "20",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 918,
+   "quote": "It should affect what engineers build, what salespeople qualify, what marketing communicates and what leadership prioritizes.",
+   "note": "PB-021 internal mobilization: category strategy drives what is built. No deprioritization rule against request volume."
+  },
+  {
+   "rule": "ENT-RULE-30",
+   "book": "20",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2746,
+   "quote": "The harness should reopen the category decision when new evidence materially changes the underlying assumptions.",
+   "note": "Reassessment triggers are harness-specific; no dependency-graph lock in book content."
+  },
+  {
+   "rule": "ENT-RULE-02",
+   "book": "21",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 652,
+   "quote": "The value map should record important needs that the company deliberately chooses not to address.",
+   "note": "VPD-PRI-004 (VPD/OS): exclusions at the customer-need level, not segments or commercial opportunities; no mandatory register or resource model."
+  },
+  {
+   "rule": "ENT-RULE-05",
+   "book": "21",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1809,
+   "quote": "Every customer profile MUST identify its segment, stakeholder and operating context.",
+   "note": "VPD-R001 is a proposed harness rule; book has no segment x use case unit for market selection."
+  },
+  {
+   "rule": "ENT-RULE-06",
+   "book": "21",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2482,
+   "quote": "Before ranking propositions for execution, evaluate non-compensatory conditions.",
+   "note": "Writer's comparison framework (section 12, 'not part of the original book'); applies to value propositions, not beachhead segments."
+  },
+  {
+   "rule": "ENT-RULE-07",
+   "book": "21",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 602,
+   "quote": "Important customer needs become more strategically attractive when existing alternatives satisfy them poorly and addressing them can support a viable business.",
+   "note": "VPD-PRI-002 (VPD/DISC) uses existing alternatives as reference; does not specify manual workarounds or doing nothing as the baseline."
+  },
+  {
+   "rule": "ENT-RULE-08",
+   "book": "21",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1173,
+   "quote": "Reject differentiation claims without a meaningful customer outcome and an identified competitive baseline.",
+   "note": "VPD-ANT-006 is VPD-inspired/ENT; competitive value (section 5) is labelled an integration, not from the book."
+  },
+  {
+   "rule": "ENT-RULE-09",
+   "book": "21",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 515,
+   "quote": "An early-stage company with an existing product must distinguish what it can deliver today from what it could deliver after further development.",
+   "note": "VPD-VMR-005 is ENT/OS and explicitly 'Not a distinct original VPD method'."
+  },
+  {
+   "rule": "ENT-RULE-13",
+   "book": "21",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 432,
+   "quote": "A pain reliever describes the mechanism by which an offering reduces an identified customer difficulty.",
+   "note": "VPD-VMR-002 (VPD): capability-to-pain mechanism. The economic-value layer and the 4-step chain are OS formalizations (VMR-004, section 5.5)."
+  },
+  {
+   "rule": "ENT-RULE-15",
+   "book": "21",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 384,
+   "quote": "Different stakeholders within one enterprise account must retain their own customer profiles and priorities.",
+   "note": "VPD-CPM-008 (VPD/ENT) supports stakeholder-specific value mapping, but gives no priority to a champion/mobilizer over other stakeholders. Weak; could be none."
+  },
+  {
+   "rule": "ENT-RULE-17",
+   "book": "21",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1456,
+   "quote": "| Commercial justification | Realizable benefits exceed acquisition and adoption costs |",
+   "note": "Section 5 value chain is an explicit integration, not from the book; no cost-of-inaction tracing."
+  },
+  {
+   "rule": "ENT-RULE-18",
+   "book": "21",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 960,
+   "quote": "Evidence that a customer experiences a problem is different from evidence that the proposed offering solves it. Both are different from evidence that the customer will pay.",
+   "note": "VPD-VAL-001 (VPD) separates problem evidence from willingness to pay; no implied/explicit-need qualification gate."
+  },
+  {
+   "rule": "ENT-RULE-19",
+   "book": "21",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 386,
+   "quote": "Strategyzer explicitly advises against combining users and payers into one customer profile",
+   "note": "Attributed to Strategyzer material, not the book text; separates users from payers but no budget/veto authority test."
+  },
+  {
+   "rule": "ENT-RULE-21",
+   "book": "21",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 398,
+   "quote": "Maintain an account-level graph linking independently modeled stakeholder profiles through shared objectives, dependencies and conflicts.",
+   "note": "Line 400 calls the account-level graph an enterprise extrapolation; doctrine's VPD-01 citation rests on extension only."
+  },
+  {
+   "rule": "ENT-RULE-24",
+   "book": "21",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 1105,
+   "quote": "Treating a list of product features as a statement of customer value.",
+   "note": "VPD-ANT-003 (VPD/DISC) is about value propositions, not demos; supports only the underlying features-vs-value idea. Weak; could be none."
+  },
+  {
+   "rule": "ENT-RULE-27",
+   "book": "21",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1852,
+   "quote": "Supporting and contradicting evidence MUST be preserved.",
+   "note": "VPD-R029 is a proposed harness rule; no active disconfirmation in book content."
+  },
+  {
+   "rule": "ENT-RULE-28",
+   "book": "21",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 1125,
+   "quote": "Attempting to address every identified customer job, pain and gain.",
+   "note": "VPD-ANT-004 (VPD): do not build for every need. Not derived from positioning; no request-volume rule."
+  },
+  {
+   "rule": "ENT-RULE-29",
+   "book": "21",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 546,
+   "quote": "A software capability alone may not produce the expected result without supporting services, infrastructure or organizational changes.",
+   "note": "VPD-VMR-006 (VPD/ENT), itself compared to Moore's whole product; no release-scope prohibition."
+  },
+  {
+   "rule": "ENT-RULE-30",
+   "book": "21",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1692,
+   "quote": "If an underlying observation is invalidated, the system should be able to identify all value propositions that depend upon it.",
+   "note": "Integration section 7.4; impact analysis is harness design."
+  },
+  {
+   "rule": "ENT-RULE-02",
+   "book": "22",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 333,
+   "quote": "Who is explicitly outside the initial target market?",
+   "note": "Reviewer question only; FAQ template 'outside the initial product scope' (line 1971) also extension."
+  },
+  {
+   "rule": "ENT-RULE-05",
+   "book": "22",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2348,
+   "quote": "The initial use case is sufficiently bounded.",
+   "note": "Checklist item (writer's). Book identifies customer and experience, not a segment x use case selection unit."
+  },
+  {
+   "rule": "ENT-RULE-06",
+   "book": "22",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2510,
+   "quote": "A critical feasibility or commercial blocker must remain visible regardless of how well the proposal performs elsewhere.",
+   "note": "Non-compensatory principle applied to proposals, not beachhead segments; harness evaluation schema."
+  },
+  {
+   "rule": "ENT-RULE-07",
+   "book": "22",
+   "verdict": "states",
+   "passage_kind": "book_cautious",
+   "line": 435,
+   "quote": "The relevant comparison is not necessarily a direct competitor. It may be an internal solution, manual process, incumbent platform or continued acceptance of the problem.",
+   "note": "WB-007 (WB + AMZ) states the status-quo baseline including doing nothing. Attribution mixes book and broader Amazon practice."
+  },
+  {
+   "rule": "ENT-RULE-08",
+   "book": "22",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 433,
+   "quote": "The proposed experience must offer a sufficiently important improvement over how customers currently address the problem.",
+   "note": "Relative improvement over current alternatives; matched-workload metrics and ban on universal claims are not in the book."
+  },
+  {
+   "rule": "ENT-RULE-09",
+   "book": "22",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1588,
+   "quote": "The future-state PR/FAQ must not automatically replace approved website messaging, sales materials or current product documentation.",
+   "note": "Present-state vs future-state split and readiness levels (WB-027) are EXT."
+  },
+  {
+   "rule": "ENT-RULE-13",
+   "book": "22",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 395,
+   "quote": "Technical performance is relevant only when it contributes to an outcome the customer values.",
+   "note": "WB-006 (WB). The near-identical 4-step chain (Capability -> Workflow change -> Operational outcome -> Business consequence, line 418) is harness implementation."
+  },
+  {
+   "rule": "ENT-RULE-14",
+   "book": "22",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 424,
+   "quote": "Feature-centric value propositions, abstract productivity promises, fabricated quantified improvements",
+   "note": "Failure-mode list (writer's); no banned-phrase rule in book content."
+  },
+  {
+   "rule": "ENT-RULE-17",
+   "book": "22",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 359,
+   "quote": "The missing capability must produce a consequence that matters.",
+   "note": "WB-005 (WB + EXT) requires consequences; no implication tracing or quantified cost of inaction."
+  },
+  {
+   "rule": "ENT-RULE-19",
+   "book": "22",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 312,
+   "quote": "The proposal should distinguish the organization, operational user, economic buyer and relevant stakeholders.",
+   "note": "WB-004 is WB + EXT; the enterprise buyer split is the EXT part (line 310 is the WB principle)."
+  },
+  {
+   "rule": "ENT-RULE-21",
+   "book": "22",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 617,
+   "quote": "For enterprise technology, the FAQ should account for multiple evaluation perspectives rather than treating the customer as a single individual.",
+   "note": "WB-012 is WB + EXT; enterprise multi-stakeholder part is extension; no conflict graph or consensus requirement."
+  },
+  {
+   "rule": "ENT-RULE-27",
+   "book": "22",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 796,
+   "quote": "The proposal should describe not only how it could succeed but also the circumstances under which it would fail.",
+   "note": "WB-017 (WB foundation + EXT); permanent counterevidence preservation is extension (line 909)."
+  },
+  {
+   "rule": "ENT-RULE-28",
+   "book": "22",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 214,
+   "quote": "The intended experience becomes the reference point against which implementation decisions are evaluated.",
+   "note": "WB-001 (WB): build decisions follow the customer proposition. Not tied to validated positioning or request volume."
+  },
+  {
+   "rule": "ENT-RULE-29",
+   "book": "22",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1130,
+   "quote": "The intended launch must represent a complete enough customer experience to deliver the central promise.",
+   "note": "WB-026 is AMZ + EXT (Amazon practice, not the book); WB-008 lifecycle experience is also AMZ + EXT."
+  },
+  {
+   "rule": "ENT-RULE-30",
+   "book": "22",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 948,
+   "quote": "Require material strategic changes to trigger review of dependent assumptions.",
+   "note": "WB-021 harness implementation; book supports iterative revision but not invalidation propagation."
+  }
+ ],
+ "uncovered": [
+  {
+   "book": "20",
+   "concept": "Three-dimensional alignment of product, company and category design (Magic Triangle)",
+   "line": 370,
+   "quote": "Product, company and category strategy must be compatible.",
+   "why_central": "PB origin; rated CORE in 15.1."
+  },
+  {
+   "book": "20",
+   "concept": "Category kings / value concentration",
+   "line": 403,
+   "quote": "The authors argue that technology markets can disproportionately reward a dominant company.",
+   "why_central": "PB origin; the book's headline thesis (76% claim, section 6.1)."
+  },
+  {
+   "book": "20",
+   "concept": "Category lifecycle (define, develop, dominate)",
+   "line": 438,
+   "quote": "Categories change as customers, vendors and supporting institutions develop shared understanding.",
+   "why_central": "PB origin; section 1.4 core model."
+  },
+  {
+   "book": "20",
+   "concept": "Category naming",
+   "line": 562,
+   "quote": "A category name should enable customers to recognize a shared problem and understand the general class of solutions.",
+   "why_central": "PB origin concept PB-011."
+  },
+  {
+   "book": "20",
+   "concept": "Category blueprint",
+   "line": 636,
+   "quote": "The category blueprint describes the capabilities, participants and relationships necessary to realize the proposed market vision.",
+   "why_central": "PB origin; rated STRONG in 15.1."
+  },
+  {
+   "book": "20",
+   "concept": "Category ecosystem",
+   "line": 883,
+   "quote": "A category exists within a network of participants that can enable, distribute, validate, implement or constrain its solutions.",
+   "why_central": "PB origin; rated STRONG in 15.1."
+  },
+  {
+   "book": "20",
+   "concept": "Category evangelism",
+   "line": 951,
+   "quote": "Evangelism develops market understanding of a problem and a proposed approach.",
+   "why_central": "PB origin concept PB-022."
+  },
+  {
+   "book": "20",
+   "concept": "Lightning strikes",
+   "line": 984,
+   "quote": "A lightning strike is a concentrated, coordinated effort to establish a market narrative and attract attention to the category and company.",
+   "why_central": "PB origin concept PB-023."
+  },
+  {
+   "book": "21",
+   "concept": "Separation of customer profile from value map",
+   "line": 141,
+   "quote": "Customer needs exist independently of the company's offering.",
+   "why_central": "VPD origin, High contribution; foundation of the canvas (section 2)."
+  },
+  {
+   "book": "21",
+   "concept": "Supporting jobs across the value lifecycle",
+   "line": 273,
+   "quote": "Customers undertake activities beyond their primary job to acquire, adopt, operate, improve and eventually discontinue a solution.",
+   "why_central": "VPD origin, Medium-High contribution."
+  },
+  {
+   "book": "21",
+   "concept": "Four levels of gains (required, expected, desired, unexpected)",
+   "line": 337,
+   "quote": "The book distinguishes four levels of gains:",
+   "why_central": "Explicitly attributed to the book."
+  },
+  {
+   "book": "21",
+   "concept": "Three kinds of fit (problem-solution, product-market, business model)",
+   "line": 694,
+   "quote": "The original methodology identifies three kinds of fit, requiring progressively different evidence.",
+   "why_central": "VPD origin; explicitly attributed to the original methodology."
+  },
+  {
+   "book": "21",
+   "concept": "Alternative value proposition hypotheses / prototyping",
+   "line": 821,
+   "quote": "Develop multiple plausible offerings or value stories before committing to one.",
+   "why_central": "VPD origin, High contribution (HYP-002, HYP-003)."
+  },
+  {
+   "book": "21",
+   "concept": "Shared visual modeling with the canvas",
+   "line": 898,
+   "quote": "The canvas externalizes assumptions and customer understanding into a shared artifact that executives, researchers, sales teams and engineers can inspect together.",
+   "why_central": "VPD origin; called one of the book's strongest contributions."
+  },
+  {
+   "book": "21",
+   "concept": "Reverse-engineering needs from existing features (anti-pattern)",
+   "line": 1065,
+   "quote": "Constructing the customer profile to justify the existing product instead of representing customer reality.",
+   "why_central": "VPD origin, High contribution."
+  },
+  {
+   "book": "21",
+   "concept": "Value realization rather than capability completion",
+   "line": 1017,
+   "quote": "A functioning capability establishes technical behavior, not necessarily customer value.",
+   "why_central": "VPD/DISC origin; guardrail."
+  },
+  {
+   "book": "22",
+   "concept": "Start with the desired customer experience (working backwards)",
+   "line": 212,
+   "quote": "Define the customer experience that should exist before determining the product, architecture and organizational capabilities needed to deliver it.",
+   "why_central": "WB origin; the book's central principle."
+  },
+  {
+   "book": "22",
+   "concept": "Future-state press release",
+   "line": 507,
+   "quote": "Write an internal hypothetical announcement describing the proposed product from the perspective of a future in which it is available to customers.",
+   "why_central": "WB origin; primary artifact."
+  },
+  {
+   "book": "22",
+   "concept": "Concise narrative as a thinking constraint",
+   "line": 541,
+   "quote": "A deliberately short document forces the author to decide which parts of the proposition matter most.",
+   "why_central": "WB origin."
+  },
+  {
+   "book": "22",
+   "concept": "Internal FAQ as feasibility narrative",
+   "line": 643,
+   "quote": "The internal FAQ exposes the organizational and commercial work required to make the customer-facing proposition credible.",
+   "why_central": "WB origin."
+  },
+  {
+   "book": "22",
+   "concept": "Assumption extraction from the customer promise",
+   "line": 675,
+   "quote": "Every proposed customer outcome depends on conditions that must hold.",
+   "why_central": "WB foundation; central to the extraction."
+  },
+  {
+   "book": "22",
+   "concept": "Written narrative before discussion",
+   "line": 826,
+   "quote": "Use a self-contained written proposal as the common reference for strategic discussion.",
+   "why_central": "WB + AMZ origin."
+  },
+  {
+   "book": "22",
+   "concept": "Independent review before collective judgment",
+   "line": 854,
+   "quote": "Reviewers should form initial judgments before hearing the opinions of other participants, particularly senior decision-makers.",
+   "why_central": "WB + EXT; described as original process."
+  },
+  {
+   "book": "22",
+   "concept": "Separate proposal quality from investment approval",
+   "line": 965,
+   "quote": "The organization must distinguish clarity of direction from sufficient justification to invest.",
+   "why_central": "WB foundation; restated as the central rule at line 2552."
+  }
+ ]
+}

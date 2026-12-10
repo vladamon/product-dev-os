@@ -1,0 +1,586 @@
+{
+ "books": [
+  "14",
+  "15",
+  "16"
+ ],
+ "verdicts": [
+  {
+   "rule": "ENT-RULE-02",
+   "book": "14",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 476,
+   "quote": "Do not make the position work for every historical customer.",
+   "note": "OA-SE-004 (D26) bad-fit boundaries = segment exclusion for positioning; no exclusion register, capability/opportunity exclusions or 10% spike rule."
+  },
+  {
+   "rule": "ENT-RULE-06",
+   "book": "14",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1257,
+   "quote": "Unknown blocks promotion; contradicted requires revision/rejection; high aggregate scores do not override gates.",
+   "note": "HX positioning gates are non-compensatory, but they are not the four Moore beachhead gates."
+  },
+  {
+   "rule": "ENT-RULE-07",
+   "book": "14",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 140,
+   "quote": "Investigate what customers would do if the offering were absent.",
+   "note": "OA-CA-001 (D19/D26); CA-002/CA-003 add status quo, manual work, internal build. 'Majority of stalled evaluations' claim not given."
+  },
+  {
+   "rule": "ENT-RULE-08",
+   "book": "14",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 238,
+   "quote": "A feature is distinctive only against relevant alternatives under comparable conditions.",
+   "note": "OA-DI-001 (D19/D26); failure mode 'Global uniqueness claims'. Matched-workload metrics are from DI-005 (BP/HX)."
+  },
+  {
+   "rule": "ENT-RULE-09",
+   "book": "14",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 84,
+   "quote": "Position capabilities customers can acquire now; future ambition is separate.",
+   "note": "OA-PR-004 (DA/D26). The five maturity tags and ledger are the 'AI harness implementation' line (HX)."
+  },
+  {
+   "rule": "ENT-RULE-10",
+   "book": "14",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 70,
+   "quote": "Alternatives determine comparative differences, which enable value, fit and category.",
+   "note": "Order is supported, but line 16 says 'logical, not irrevocably linear' and downstream (category) can change upstream; rule's 'strictly prohibited' is stronger."
+  },
+  {
+   "rule": "ENT-RULE-11",
+   "book": "14",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 588,
+   "quote": "Create context only when existing categories cannot explain a valuable new approach and education burden is feasible.",
+   "note": "OA-MC-006 (D19/DA); close to gates 1-3 but no 18-24 month runway threshold."
+  },
+  {
+   "rule": "ENT-RULE-12",
+   "book": "14",
+   "verdict": "states",
+   "passage_kind": "book_cautious",
+   "line": 616,
+   "quote": "Trends may strengthen existing positioning but are not competitive value.",
+   "note": "OA-MC-008 attributed D19/HX."
+  },
+  {
+   "rule": "ENT-RULE-13",
+   "book": "14",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 322,
+   "quote": "Connect mechanism to operational effect and meaningful customer improvement.",
+   "note": "OA-VA-001 gives three links; rule adds mandatory 'economic value' link, and VA-002 lists 'abstract money claims' as a failure mode."
+  },
+  {
+   "rule": "ENT-RULE-14",
+   "book": "14",
+   "verdict": "states",
+   "passage_kind": "book_cautious",
+   "line": 364,
+   "quote": "Generic cost and productivity claims conceal why buyers should prefer the offering.",
+   "note": "OA-VA-004 (D26 only). Banned-phrase text audit is rule's addition."
+  },
+  {
+   "rule": "ENT-RULE-15",
+   "book": "14",
+   "verdict": "states",
+   "passage_kind": "book_cautious",
+   "line": 392,
+   "quote": "Prioritize value for the person motivated to drive purchase, not every stakeholder equally.",
+   "note": "OA-VA-006 (D26). Mobilizer vocabulary and 2-3 theme count are not Dunford's."
+  },
+  {
+   "rule": "ENT-RULE-18",
+   "book": "14",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 162,
+   "quote": "Assuming dissatisfaction means switching.",
+   "note": "Failure-mode line of OA-CA-002 (D19): dissatisfaction is not action. No implied/explicit need taxonomy or qualification gate."
+  },
+  {
+   "rule": "ENT-RULE-19",
+   "book": "14",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 512,
+   "quote": "Enthusiasm as purchasing power.",
+   "note": "Failure mode of OA-SE-006 (BP/HX). No economic-buyer concept in Dunford passages."
+  },
+  {
+   "rule": "ENT-RULE-20",
+   "book": "14",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 396,
+   "quote": "Likes product but cannot or will not sponsor it.",
+   "note": "OA-VA-006 (D26) champion contra-evidence; underlying idea only, no Adamson archetypes."
+  },
+  {
+   "rule": "ENT-RULE-22",
+   "book": "14",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 812,
+   "quote": "Help buyer understand approaches and trade-offs, then prove differentiated outcomes.",
+   "note": "OA-VL-002 (DA/HX). Alternatives before proof; no five-stage sequence, Commercial Insight or decision-criteria step."
+  },
+  {
+   "rule": "ENT-RULE-24",
+   "book": "14",
+   "verdict": "states",
+   "passage_kind": "book_cautious",
+   "line": 938,
+   "quote": "Demo should prove consequential outcomes not enumerate features.",
+   "note": "OA-EX-004 attributed DA/HX, so cautious. 15-minute limit not given."
+  },
+  {
+   "rule": "ENT-RULE-25",
+   "book": "14",
+   "verdict": "states",
+   "passage_kind": "book_cautious",
+   "line": 798,
+   "quote": "Test with qualified buyers in interactive decision contexts.",
+   "note": "OA-VL-001 (D26/DA) plus OA-VL-005 (D26, line 854) on website tests. Both from 2026 material, not the 2019 book."
+  },
+  {
+   "rule": "ENT-RULE-26",
+   "book": "14",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 802,
+   "quote": "Praise without preference; wrong comparison.",
+   "note": "OA-VL-001 contra-evidence (D26/DA). Advance/Continuation classification and resource-commitment criteria are not given; stage model VL-003 is HX."
+  },
+  {
+   "rule": "ENT-RULE-27",
+   "book": "14",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 882,
+   "quote": "Seek evidence that distinguishes competing explanations and challenges preferred position.",
+   "note": "OA-VL-007 is BP/HX; POS-R025 (HX) on preserving counterevidence."
+  },
+  {
+   "rule": "ENT-RULE-28",
+   "book": "14",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 910,
+   "quote": "Prioritize capabilities that strengthen differentiated value or necessary parity.",
+   "note": "OA-EX-002 is BP/HX; not attributed to Dunford."
+  },
+  {
+   "rule": "ENT-RULE-30",
+   "book": "14",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 952,
+   "quote": "Reassess when product, buyer behavior or actual competition changes.",
+   "note": "OA-EX-005 (D19/D26). Automatic flag/lock and invalidation propagation are HX (line 76, POS-R028)."
+  },
+  {
+   "rule": "ENT-RULE-01",
+   "book": "15",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 45,
+   "quote": "A strategy must contain three mutually connected elements:",
+   "note": "GSBS-PR-001 (R). 'Cannot be approved' and E3/E4 evidence are additions."
+  },
+  {
+   "rule": "ENT-RULE-02",
+   "book": "15",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 325,
+   "quote": "Strategic choice becomes meaningful through its exclusions.",
+   "note": "GSBS-SC-002 (R principle; register is H formalization). Concentration also in RA-001 (R)."
+  },
+  {
+   "rule": "ENT-RULE-03",
+   "book": "15",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 709,
+   "quote": "In some systems, the overall outcome depends on every essential component functioning adequately. Improvements in nonlimiting components may not improve the overall result.",
+   "note": "Chain-link applies 'in some systems'; DG-002 (R+) warns against inventing a single root challenge. Rule mandates a single binding constraint always."
+  },
+  {
+   "rule": "ENT-RULE-06",
+   "book": "15",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 805,
+   "quote": "An attractive market opportunity does not automatically represent an attractive strategic opportunity for a particular company.",
+   "note": "RA-002 (R+/G) feasibility idea only. Non-compensatory gates are harness (line 1583); no Moore gates."
+  },
+  {
+   "rule": "ENT-RULE-07",
+   "book": "15",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 449,
+   "quote": "Competitive advantage must be evaluated relative to alternatives and within circumstances where customers value the difference.",
+   "note": "AH-002 (R): relative advantage, but no status-quo or manual-workaround baseline."
+  },
+  {
+   "rule": "ENT-RULE-08",
+   "book": "15",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 447,
+   "quote": "A capability is not necessarily a competitive advantage merely because it is technically impressive.",
+   "note": "AH-002 (R): advantage is relative and contextual; no matched-workload benchmark requirement."
+  },
+  {
+   "rule": "ENT-RULE-12",
+   "book": "15",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 561,
+   "quote": "The relevant question is not simply whether a trend is growing, but whether it creates a consequential change the company can exploit.",
+   "note": "AH-007 (R). Rumelt treats change as a possible source of advantage, not only urgency context; supports only 'trend alone is not value'."
+  },
+  {
+   "rule": "ENT-RULE-14",
+   "book": "15",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 1053,
+   "quote": "Language creates an impression of strategic sophistication without communicating consequential reasoning or decisions.",
+   "note": "AP-001 strategic fluff (R) concerns strategy language, not value claims; no banned-phrase list."
+  },
+  {
+   "rule": "ENT-RULE-27",
+   "book": "15",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 999,
+   "quote": "Rumelt's treatment of strategy as hypothesis and critical examination of one's own thinking supports this practice. The formal falsification procedure is a harness extension.",
+   "note": "VR-002 is R+/G; the extraction itself says formal disconfirmation is an extension. Permanent preservation of counterevidence not in book."
+  },
+  {
+   "rule": "ENT-RULE-28",
+   "book": "15",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 351,
+   "quote": "Strategic actions must reinforce one another and collectively implement the guiding policy.",
+   "note": "SC-003 (R). Harness line 1892 lets features enter the roadmap via customer commitment or operational necessity, softer than the rule."
+  },
+  {
+   "rule": "ENT-RULE-30",
+   "book": "15",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1041,
+   "quote": "Propagate material diagnosis changes into dependent policies and actions.",
+   "note": "VR-003 AI harness line (R+/H). GSBS-ST-001 cited by the rule is H (line 1163)."
+  },
+  {
+   "rule": "ENT-RULE-06",
+   "book": "16",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2355,
+   "quote": "A very high problem-severity score must not mathematically compensate for a binding regulatory constraint that makes the product impossible to deploy.",
+   "note": "Section 10 harness integration; account-level, not segment beachhead gates."
+  },
+  {
+   "rule": "ENT-RULE-07",
+   "book": "16",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 1405,
+   "quote": "The status quo is therefore an active competitive alternative, even when no competing product is being evaluated.",
+   "note": "CC-INS-005 (CC+EP+HX); also CC-BAR-001. Not framed as a differentiation baseline."
+  },
+  {
+   "rule": "ENT-RULE-15",
+   "book": "16",
+   "verdict": "contradicts",
+   "passage_kind": "book",
+   "line": 1021,
+   "quote": "The additional requirement is group-level tailoring: establishing a consistent explanation of how the change benefits the organization as a whole.",
+   "note": "Partial conflict: the book frames value for the group as a whole, and Mobilizers advocate organizational improvement (line 466). The rule centres value on the champion's personal metrics. Group-level tailoring is on the high-confidence list (line 2417)."
+  },
+  {
+   "rule": "ENT-RULE-16",
+   "book": "16",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1210,
+   "quote": "**The harness must maintain separate modes for discovery, hypothesis testing and commercial reframing.**",
+   "note": "Writer's adaptation, not the book. HX section 6.2 (line 1501) allows modes in the same meeting if boundaries are recorded, which is softer than the rule's prohibition."
+  },
+  {
+   "rule": "ENT-RULE-17",
+   "book": "16",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 1403,
+   "quote": "Organizations evaluate change against the cost and risks of maintaining current practices.",
+   "note": "CC-INS-005 (CC+EP+HX). No SPIN implication questioning or quantified R_inaction > R_adoption."
+  },
+  {
+   "rule": "ENT-RULE-18",
+   "book": "16",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 263,
+   "quote": "Positive sentiment is evidence about the respondent. Organizational buying intent requires evidence that relevant people are coordinating around a possible change.",
+   "note": "CC-ORG-003 (CC+HX). Distinction holds, but the commitment is organizational coordination, not an implied/explicit need with budget."
+  },
+  {
+   "rule": "ENT-RULE-19",
+   "book": "16",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 265,
+   "quote": "Expressions of enthusiasm can coexist with complete organizational inactivity.",
+   "note": "Supports 'enthusiasm is not demand'. The economic buyer role is explicitly broader practice, not the authors' (line 806)."
+  },
+  {
+   "rule": "ENT-RULE-20",
+   "book": "16",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 152,
+   "quote": "The critical distinction is between someone who helps the supplier understand the organization and someone who can help the organization change.",
+   "note": "Seven profiles, Mobilizers vs Talkers are high-confidence book concepts. The book lists Climber as a Talker (rule omits it) and says a Mobilizer may reject the vendor."
+  },
+  {
+   "rule": "ENT-RULE-21",
+   "book": "16",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 942,
+   "quote": "Agreement on a solution is difficult when stakeholders disagree about the underlying problem.",
+   "note": "Consensus around the problem is book. The conflict graph is HX (line 351). Unanimity is not required (CC-CON-007, EP+HX, line 1136)."
+  },
+  {
+   "rule": "ENT-RULE-22",
+   "book": "16",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 1261,
+   "quote": "The authors' unteaching concept concerns exposing weaknesses in an existing understanding before proposing a different perspective.",
+   "note": "Reframe before proposing; the five-stage pitch sequence and demo rule are not given."
+  },
+  {
+   "rule": "ENT-RULE-23",
+   "book": "16",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 1294,
+   "quote": "The insight must provide a compelling reason to reconsider current practices and a commercially relevant reason to consider the supplier.",
+   "note": "CC-INS-003; Commercial Insight is a high-confidence book concept. Extension (line 1552) says agreement with a reframe is not independent evidence."
+  },
+  {
+   "rule": "ENT-RULE-26",
+   "book": "16",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 1749,
+   "quote": "Supplier activity is not a reliable measure of customer progression.",
+   "note": "CC-ADV-001 (CC+HX). The commitment ladder is HX (line 1790); Advance/Continuation terms are Rackham's."
+  },
+  {
+   "rule": "ENT-RULE-27",
+   "book": "16",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2449,
+   "quote": "The system MUST preserve contradictory evidence.",
+   "note": "EBR-004, harness rule table."
+  },
+  {
+   "rule": "ENT-RULE-28",
+   "book": "16",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 3431,
+   "quote": "A commercially attractive account can still be strategically unattractive if winning it requires extensive custom development that does not generalize to the intended market.",
+   "note": "Section 16.5 harness resource-allocation advice."
+  }
+ ],
+ "uncovered": [
+  {
+   "book": "14",
+   "concept": "Phantom competitors: separate real substitutes from plausible threats",
+   "line": 196,
+   "quote": "Separate real substitutes from plausible threats and adjacent products.",
+   "why_central": "OA-CA-005 attributed D19/D26; the rules cover status quo but not phantom/watchlist competitors."
+  },
+  {
+   "book": "14",
+   "concept": "Best-fit by disproportionate relevance",
+   "line": 434,
+   "quote": "Find customers who care strongly about distinctive value, not everyone with the problem.",
+   "why_central": "OA-SE-001 (D19/D26) is one of five core components; ENT-RULE-04 cites it but defines segments by reference behaviour instead."
+  },
+  {
+   "book": "14",
+   "concept": "Compare best and worst customers",
+   "line": 462,
+   "quote": "Compare successful and unsuccessful customers to establish patterns and boundaries.",
+   "why_central": "OA-SE-003 (D19/D26); core input to best-fit analysis."
+  },
+  {
+   "book": "14",
+   "concept": "Real benefit is not differentiated benefit",
+   "line": 350,
+   "quote": "Real benefits are not necessarily differentiated benefits.",
+   "why_central": "OA-VA-003 (D19/D26); 'differentiated value' is a core component."
+  },
+  {
+   "book": "14",
+   "concept": "Purchase drivers vs purchase requirements",
+   "line": 406,
+   "quote": "Separate what motivates purchase from what permits it; same attribute may play different roles.",
+   "why_central": "OA-VA-007 (D26), named as an author-documented 2026 change."
+  },
+  {
+   "book": "14",
+   "concept": "Define the object being positioned (product, wedge, suite, platform)",
+   "line": 112,
+   "quote": "Define the object being purchased: single product, wedge, suite or platform.",
+   "why_central": "OA-PR-006 (D26); multiproduct scope is a headline 2026 change (line 10)."
+  },
+  {
+   "book": "14",
+   "concept": "Cross-functional positioning team",
+   "line": 714,
+   "quote": "Different functions contribute distinct evidence.",
+   "why_central": "OA-WS-001 (D19/D26); part of the book's process."
+  },
+  {
+   "book": "14",
+   "concept": "Release inherited assumptions",
+   "line": 742,
+   "quote": "Share vocabulary and allow historical category to change.",
+   "why_central": "OA-WS-003 (D19/D26); one of the original ten steps (line 10)."
+  },
+  {
+   "book": "15",
+   "concept": "Bad strategy hallmarks",
+   "line": 1047,
+   "quote": "Rumelt identifies four principal characteristics of bad strategy: failure to confront the challenge, confusing desired outcomes with strategy, inadequate strategic objectives and empty strategic language.",
+   "why_central": "Core thesis of the book (R); only touched in RULE-01's anti-pattern."
+  },
+  {
+   "book": "15",
+   "concept": "Leverage",
+   "line": 425,
+   "quote": "Strategic leverage occurs when focused effort produces disproportionately valuable consequences.",
+   "why_central": "GSBS-AH-001 (R); a named source of power."
+  },
+  {
+   "book": "15",
+   "concept": "Proximate objectives",
+   "line": 683,
+   "quote": "A proximate objective translates a difficult strategic challenge into an attainable intermediate result.",
+   "why_central": "GSBS-PT-002 (R)."
+  },
+  {
+   "book": "15",
+   "concept": "Strategy as designed system",
+   "line": 371,
+   "quote": "Strategic effectiveness may result from the deliberate arrangement of mutually supporting activities rather than from possessing an individually superior component.",
+   "why_central": "GSBS-SC-004 (R)."
+  },
+  {
+   "book": "15",
+   "concept": "Isolating mechanisms / durability of advantage",
+   "line": 491,
+   "quote": "An advantage becomes more strategically valuable when competitors cannot quickly or economically neutralize it.",
+   "why_central": "GSBS-AH-004 (R)."
+  },
+  {
+   "book": "15",
+   "concept": "Organizational inertia",
+   "line": 607,
+   "quote": "Organizations may fail to adapt despite recognizing the need for change.",
+   "why_central": "GSBS-DG-007 (R)."
+  },
+  {
+   "book": "15",
+   "concept": "Organizational entropy",
+   "line": 629,
+   "quote": "Without deliberate coordination, organizations tend to accumulate disorder, incompatible activities and unnecessary complexity.",
+   "why_central": "GSBS-DG-008 (R)."
+  },
+  {
+   "book": "15",
+   "concept": "Growth is not automatically strategic success",
+   "line": 539,
+   "quote": "Growth can be strategically harmful when it increases complexity, weakens focus or consumes resources without strengthening the business.",
+   "why_central": "GSBS-AH-006 (R)."
+  },
+  {
+   "book": "16",
+   "concept": "Collective learning",
+   "line": 1062,
+   "quote": "Collective learning occurs when stakeholders investigate the problem together, understand each other's perspectives and revise their shared understanding.",
+   "why_central": "On the high-confidence author list (line 2418)."
+  },
+  {
+   "book": "16",
+   "concept": "Lowest-common-denominator consensus",
+   "line": 980,
+   "quote": "When stakeholders have difficulty reconciling their priorities, they may choose the narrowest option that everyone can tolerate.",
+   "why_central": "CC-CON-003 (CC+HX); explains why consensus deals shrink."
+  },
+  {
+   "book": "16",
+   "concept": "Commercial coaching",
+   "line": 1898,
+   "quote": "This differs from asking the contact to teach the supplier everything about the account. It involves jointly preparing the organization to evaluate and decide effectively.",
+   "why_central": "On the high-confidence author list (line 2420)."
+  },
+  {
+   "book": "16",
+   "concept": "Teach where stakeholders already learn",
+   "line": 1434,
+   "quote": "Relevant customer stakeholders often investigate problems and emerging approaches before participating in a supplier-led evaluation.",
+   "why_central": "CC-INS-006 (CC+HX)."
+  },
+  {
+   "book": "16",
+   "concept": "Mobilizers advocate change, not a vendor",
+   "line": 466,
+   "quote": "The most important distinction is that a Mobilizer advocates for an organizational improvement, not necessarily for a particular vendor.",
+   "why_central": "CC-STK-001; RULE-20 assumes Mobilizer alignment with the vendor."
+  },
+  {
+   "book": "16",
+   "concept": "Skeptic vs Blocker distinction; Blockers",
+   "line": 573,
+   "quote": "The distinction between a Skeptic and a Blocker is not the intensity of their criticism. It is whether they are genuinely willing to reconsider their position when evidence warrants it.",
+   "why_central": "Part of the seven profiles (high confidence); no rule covers Blockers."
+  },
+  {
+   "book": "16",
+   "concept": "Group-level tailoring",
+   "line": 1021,
+   "quote": "The additional requirement is group-level tailoring: establishing a consistent explanation of how the change benefits the organization as a whole.",
+   "why_central": "On the high-confidence author list (line 2417); no rule adopts it."
+  }
+ ]
+}

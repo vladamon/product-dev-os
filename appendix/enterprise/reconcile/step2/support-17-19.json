@@ -1,0 +1,584 @@
+{
+ "books": [
+  "17",
+  "18",
+  "19"
+ ],
+ "verdicts": [
+  {
+   "rule": "ENT-RULE-07",
+   "book": "17",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 739,
+   "quote": "Organizations may recognize the value of an improvement while preferring internal development, existing vendors, process changes or continued inaction.",
+   "note": "SPIN-020 is labelled H (harness); status-quo/inaction as alternative is not attributed to Rackham."
+  },
+  {
+   "rule": "ENT-RULE-13",
+   "book": "17",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 849,
+   "quote": "**Explanation:** Classify product claims according to whether they describe a capability, a general useful effect or an effect connected to an explicit customer need.",
+   "note": "Rackham's Features/Advantages/Benefits (SPIN-024, attribution R) links capability to need; the rule's four-step chain to economic value is not in the book."
+  },
+  {
+   "rule": "ENT-RULE-16",
+   "book": "17",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 84,
+   "quote": "Commercially developed needs must not be retroactively classified as independently discovered market demand.",
+   "note": "Mode A/Mode B separation (and the NEUTRAL_RESEARCH / COMMERCIAL_DISCOVERY names, line 2037) is the extraction's harness architecture; Rackham's SPIN is a commercial method."
+  },
+  {
+   "rule": "ENT-RULE-17",
+   "book": "17",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 401,
+   "quote": "An implication question explores what follows from a problem. In commercial SPIN, such exploration can also increase a buyer's perception of its significance.",
+   "note": "Implication questions are core Rackham; quantified R_inaction > R_adoption and buyer financial data are not. Cost-of-inaction concept SPIN-014 is R+A (adapted)."
+  },
+  {
+   "rule": "ENT-RULE-18",
+   "book": "17",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 365,
+   "quote": "**Explanation:** Rackham distinguishes dissatisfaction with the current situation from a buyer articulating a desired change.",
+   "note": "Distinction is Rackham's (SPIN-009, R), but the rule redefines Explicit Need as budget commitment; the extraction treats explicit need as a desire, weaker than an approved initiative (line 379) and not purchasing readiness (SPIN-021)."
+  },
+  {
+   "rule": "ENT-RULE-19",
+   "book": "17",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 789,
+   "quote": "**Explanation:** There is a gap between an individual's recognition of value and the organization's ability to execute a purchasing decision.",
+   "note": "SPIN-022 is labelled M+H; the extraction says SPIN develops individual recognition and modern practice must cover the organizational decision."
+  },
+  {
+   "rule": "ENT-RULE-21",
+   "book": "17",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 731,
+   "quote": "**Next action:** Investigate whether different stakeholders' objectives are aligned or in conflict.",
+   "note": "Only a harness next-action field; the extraction's limitations table (line 2375) says SPIN does not address organizational consensus."
+  },
+  {
+   "rule": "ENT-RULE-22",
+   "book": "17",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 223,
+   "quote": "**Explanation:** A solution presentation is more relevant after the interviewer understands the customer's circumstances and requirements.",
+   "note": "SPIN-003 (R+A): discover before presenting capability. The rule's five-stage pitch sequence (insight, alternatives, criteria) is not SPIN."
+  },
+  {
+   "rule": "ENT-RULE-24",
+   "book": "17",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 877,
+   "quote": "**Explanation:** Commercial presentations should be selective. Present the capabilities relevant to the customer's needs rather than systematically listing everything the product can do.",
+   "note": "SPIN-025 (R+A) opposes listing every capability; the rule's representative-workload outcome demo and 15-minute limit are not in the book."
+  },
+  {
+   "rule": "ENT-RULE-26",
+   "book": "17",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 1075,
+   "quote": "**Explanation:** Rackham distinguishes successful commercial progression from unsuccessful outcomes, including situations in which contact continues without movement toward a sale.",
+   "note": "Advance/Continuation is Rackham's (Order/Advance/Continuation/No-sale, line 1077). Rule extends it to hypothesis validation and to specific resource commitments; kept at supports because of those additions."
+  },
+  {
+   "rule": "ENT-RULE-27",
+   "book": "17",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 956,
+   "quote": "**Explanation:** A legitimate objection can reveal that the product, positioning or target segment is fundamentally unsuitable.",
+   "note": "SPIN-028 is labelled H; preserving contradictory evidence (SPIN-R35) is likewise a harness rule."
+  },
+  {
+   "rule": "ENT-RULE-02",
+   "book": "18",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 537,
+   "quote": "This requires concentrating engineering, sales, marketing, partnerships and customer-success resources on substantially the same customer problem.",
+   "note": "CTC-012 (MOORE) concentration; the explicit exclusion statement (line 560) is a harness field, and the Exclusion Register and 10% spike exception are not in the book."
+  },
+  {
+   "rule": "ENT-RULE-04",
+   "book": "18",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 355,
+   "quote": "Two enterprises can have similar technical problems without belonging to the same effective market if their purchasing decisions, requirements and reference communities are entirely different.",
+   "note": "CTC-008 (MOORE): market defined by shared needs and mutual reference behavior."
+  },
+  {
+   "rule": "ENT-RULE-05",
+   "book": "18",
+   "verdict": "states",
+   "passage_kind": "book_cautious",
+   "line": 408,
+   "quote": "The strategic unit is the intersection of a sufficiently homogeneous customer segment and a significant use case.",
+   "note": "CTC-009 is MOORE + MOORE-EXT; the formula is called 'an operational representation of Moore's approach' (line 412)."
+  },
+  {
+   "rule": "ENT-RULE-06",
+   "book": "18",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 573,
+   "quote": "Moore's selection methodology evaluates candidate scenarios against nine factors, with four serving as primary elimination criteria and the other five informing the comparative attractiveness of surviving candidates.",
+   "note": "Four elimination criteria match the rule's gates. 'Non-compensatory' labelling, runway-based feasibility and decision logging are harness additions; the 90-day test is flagged as uncertain (line 1271)."
+  },
+  {
+   "rule": "ENT-RULE-07",
+   "book": "18",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 1446,
+   "quote": "The **market alternative** represents the established way the customer addresses the problem and often the source of the budget.",
+   "note": "CTC-030 (MOORE) market alternative vs product alternative; the rule's 'status quo wins most stalled deals' claim is not in the book."
+  },
+  {
+   "rule": "ENT-RULE-09",
+   "book": "18",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1497,
+   "quote": "This claim is credible only to the extent that the product demonstrably delivers the stated workflow.",
+   "note": "Writer's comment on an example in CTC-031 (MOORE + HARNESS); no maturity-state tagging in the book."
+  },
+  {
+   "rule": "ENT-RULE-11",
+   "book": "18",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1524,
+   "quote": "**Failure modes:** Mistaking messaging clarity for product differentiation; inventing outcome claims; creating a new category when customers already use a more useful purchasing frame.",
+   "note": "Only a failure-mode field; no category-creation gates in Moore's text as extracted."
+  },
+  {
+   "rule": "ENT-RULE-13",
+   "book": "18",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 474,
+   "quote": "Rather than discussing abstract personas, the company constructs a plausible account of how a customer experiences a problem and how the proposed solution would change the situation.",
+   "note": "Target-customer scenarios (CTC-011, MOORE) run from enabling capabilities to economic rewards; weak support, not a feature-to-value causal chain."
+  },
+  {
+   "rule": "ENT-RULE-14",
+   "book": "18",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1435,
+   "quote": "**Failure modes:** Leading with novel architecture rather than customer significance; using abstract transformation language; creating a positioning statement that tries to address every possible use case.",
+   "note": "Failure-mode field of CTC-029; the book passage (line 1414) contrasts technology-centric with problem-centric positioning, not generic business benefits."
+  },
+  {
+   "rule": "ENT-RULE-17",
+   "book": "18",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 229,
+   "quote": "**Explanation:** The ideal initial mainstream customer has a sufficiently serious problem that continuing with conventional alternatives is itself risky or costly.",
+   "note": "Pragmatist in pain (CTC-005, MOORE). The R_inaction > R_adoption formula is explicitly 'not a numerically established formula from Moore' (line 237); discovery-call quantification is not Moore's."
+  },
+  {
+   "rule": "ENT-RULE-19",
+   "book": "18",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 442,
+   "quote": "The existence of a technical user, champion or innovation sponsor does not establish that an economic buyer exists for the intended offering.",
+   "note": "CTC-010 (MOORE); also CTC-002 on enthusiasts."
+  },
+  {
+   "rule": "ENT-RULE-26",
+   "book": "18",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 1027,
+   "quote": "**Explanation:** Early enthusiasm is valuable for generating opportunities but insufficient for establishing mainstream commercial demand.",
+   "note": "CTC-022 is MOORE + HARNESS and its evidence ladder is labelled harness (line 1079); Advance/Continuation terms are not Moore's."
+  },
+  {
+   "rule": "ENT-RULE-27",
+   "book": "18",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1766,
+   "quote": "| `CTC-R033` | Preserve uncertainty and contradictory evidence during market evaluation. |",
+   "note": "Harness canonical rule; not attributed to Moore."
+  },
+  {
+   "rule": "ENT-RULE-28",
+   "book": "18",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2427,
+   "quote": "Before accepting a proposed feature into the strategic roadmap, the harness should require answers to the following questions:",
+   "note": "Whole-product roadmap admission test is a harness section."
+  },
+  {
+   "rule": "ENT-RULE-29",
+   "book": "18",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 1108,
+   "quote": "The whole product encompasses the additional capabilities, services, integrations and organizational arrangements necessary for the target customer to achieve the promised outcome.",
+   "note": "CTC-023 (FOUNDATION + MOORE): whole product is required to win pragmatists. 'Minimum viable whole product' is a harness term (line 1179), and the specific artifacts (SOC2, SSO) are the rule's."
+  },
+  {
+   "rule": "ENT-RULE-30",
+   "book": "18",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 2492,
+   "quote": "**Reconsider the beachhead** when evidence repeatedly contradicts its underlying assumptions, the problem proves less compelling than expected or a viable whole product cannot be delivered.",
+   "note": "Harness expansion section; no dependency-graph invalidation in the book."
+  },
+  {
+   "rule": "ENT-RULE-07",
+   "book": "19",
+   "verdict": "states",
+   "passage_kind": "book_cautious",
+   "line": 89,
+   "quote": "Dunford's buyer-centric approach differentiates three competitive outcomes: retaining the current approach, selecting a new solution and abandoning the purchasing decision because of uncertainty.",
+   "note": "Status quo as a real competitor; SP-CF-001/002 (DUN-EXT) add customer-considered alternatives. The 'majority of stalled evaluations' claim is not given."
+  },
+  {
+   "rule": "ENT-RULE-08",
+   "book": "19",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 528,
+   "quote": "- **Explanation:** Explain genuine strengths, weaknesses and suitable contexts for alternatives instead of presenting the proposed product as universally superior.",
+   "note": "SP-CF-004 (DUN) rejects universal superiority; matched-workload benchmarks and E4 evidence are the rule's additions."
+  },
+  {
+   "rule": "ENT-RULE-09",
+   "book": "19",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 362,
+   "quote": "- **Explanation:** The commercial narrative should be grounded in what customers can realistically obtain. Future capabilities and strategic vision must be identified separately.",
+   "note": "SP-PR-005 (DUN-EXT); the five maturity tags and the ledger are not in the source."
+  },
+  {
+   "rule": "ENT-RULE-10",
+   "book": "19",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 250,
+   "quote": "Dunford's positioning methodology identifies five connected components: competitive alternatives, distinctive capabilities, differentiated value, best-fit customers and market category.",
+   "note": "Lists the five components in order (from her positioning work, not Sales Pitch itself); a strict, invalidating dependency order is not stated here."
+  },
+  {
+   "rule": "ENT-RULE-12",
+   "book": "19",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 983,
+   "quote": "- **Explanation:** Treating a widely recognized technological trend as a unique reason to purchase.",
+   "note": "SP-AP-002 (DUN) anti-pattern: generic market trend as differentiation."
+  },
+  {
+   "rule": "ENT-RULE-13",
+   "book": "19",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 571,
+   "quote": "- **Explanation:** A capability describes what the product can do. Value describes the beneficial consequence for the customer.",
+   "note": "SP-VC-001 (DUN). The explicit multi-step value chain (SP-VC-002, section 8) is HAR/SYN extension."
+  },
+  {
+   "rule": "ENT-RULE-14",
+   "book": "19",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 336,
+   "quote": "- **Explanation:** General usefulness does not establish a competitive reason to purchase.",
+   "note": "SP-PR-003 (DUN); no banned-phrase list or text audit."
+  },
+  {
+   "rule": "ENT-RULE-15",
+   "book": "19",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 597,
+   "quote": "- **Explanation:** Group related capabilities into a manageable number of meaningful outcome themes rather than presenting an undifferentiated inventory.",
+   "note": "SP-VC-003 (DUN/SYN) value themes; champion equipping (SP-PT-004, line 696) is DUN-EXT/ENT and does not say value must be mapped to the champion's metrics."
+  },
+  {
+   "rule": "ENT-RULE-16",
+   "book": "19",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1365,
+   "quote": "The AI facilitator must know which mode it is operating in.",
+   "note": "Mode separation is the extraction's addition; it notes Dunford deliberately combines discovery and selling in one pitch (line 1350, also line 215)."
+  },
+  {
+   "rule": "ENT-RULE-19",
+   "book": "19",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1132,
+   "quote": "Equally, a positive reaction from someone without decision authority may have little impact on organizational purchasing behavior.",
+   "note": "Stakeholder adaptation section (6.4) is extension; it defers to The Challenger Customer."
+  },
+  {
+   "rule": "ENT-RULE-21",
+   "book": "19",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1118,
+   "quote": "Different stakeholder reactions should produce an organizational alignment map.",
+   "note": "Extension section 6.4; no consensus-forging in Dunford as extracted."
+  },
+  {
+   "rule": "ENT-RULE-22",
+   "book": "19",
+   "verdict": "states",
+   "passage_kind": "book",
+   "line": 383,
+   "quote": "- **Explanation:** Begin substantive selling by giving buyers a useful framework for understanding the market before demonstrating the product.",
+   "note": "Setup (insight, alternatives, perfect world) before follow-through is Dunford's. The rule adds 'Commercial Insight' (an Adamson term) and says the first half of the call is setup; line 227 says the follow-through should get the larger share of time."
+  },
+  {
+   "rule": "ENT-RULE-23",
+   "book": "19",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 396,
+   "quote": "- **Explanation:** The insight explains an important observation about the problem space that makes the product's particular advantages relevant.",
+   "note": "Dunford's market insight ties to differentiation but is not framed as challenging the buyer's belief or exposing hidden risk."
+  },
+  {
+   "rule": "ENT-RULE-24",
+   "book": "19",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 448,
+   "quote": "- **Explanation:** Demonstrate capabilities as mechanisms through which relevant differentiated outcomes are achieved.",
+   "note": "SP-NS-006 plus SP-AP-001 'feature parade' (DUN); the representative workload and 15-minute limit are the rule's."
+  },
+  {
+   "rule": "ENT-RULE-25",
+   "book": "19",
+   "verdict": "supports",
+   "passage_kind": "book",
+   "line": 882,
+   "quote": "- **Explanation:** Develop narratives with sales participation, rehearse their delivery and test them with qualified new prospects before broad rollout.",
+   "note": "SP-VA-008 (DUN) supports live testing; the ban on ad and landing-page metrics as validation is not in this extraction."
+  },
+  {
+   "rule": "ENT-RULE-26",
+   "book": "19",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 1035,
+   "quote": "- **Explanation:** Treating positive sentiment as equivalent to purchasing behavior.",
+   "note": "SP-AP-006 is RES/HAR; Dunford's 'ask' (SP-CT-004) asks for a next step but does not classify Advances against Continuations."
+  },
+  {
+   "rule": "ENT-RULE-27",
+   "book": "19",
+   "verdict": "extension_only",
+   "passage_kind": "extension",
+   "line": 776,
+   "quote": "- **Explanation:** Evidence contradicting the positioning hypothesis must receive the same recording and analysis treatment as supportive evidence.",
+   "note": "SP-EV-005 is RES/HAR; the falsification protocol is extension too."
+  },
+  {
+   "rule": "ENT-RULE-30",
+   "book": "19",
+   "verdict": "supports",
+   "passage_kind": "book_cautious",
+   "line": 1460,
+   "quote": "Dunford generally regards weak positioning as a major upstream cause of sales pitch failure. Her recommended approach begins by revisiting positioning rather than immediately polishing presentation materials.",
+   "note": "Downstream pitch depends on upstream positioning; the automatic flagging, locking and dependency graph are not in the source."
+  }
+ ],
+ "uncovered": [
+  {
+   "book": "17",
+   "concept": "Need-payoff questions: buyer articulates value of solving the problem",
+   "line": 642,
+   "quote": "Need-payoff questions invite the respondent to articulate the value of improving a situation.",
+   "why_central": "One of the four SPIN question types; no rule covers need-payoff (RULE-17 covers implication only)."
+  },
+  {
+   "book": "17",
+   "concept": "Minimize situation questions",
+   "line": 270,
+   "quote": "**Explanation:** Collecting background has a cost. Repeated questions about information that could have been obtained beforehand consume the stakeholder's time without necessarily producing valuable learning.",
+   "why_central": "Core SPIN finding (R+A) on question mix; no rule addresses it."
+  },
+  {
+   "book": "17",
+   "concept": "Complex sales need a different method than small sales",
+   "line": 177,
+   "quote": "**Explanation:** Practices effective in a short transactional sale are not necessarily effective in a complex sale involving substantial investment, organizational risk, multiple stakeholders and extended evaluation.",
+   "why_central": "Rackham's founding premise (SPIN-001)."
+  },
+  {
+   "book": "17",
+   "concept": "Objection prevention over objection handling",
+   "line": 934,
+   "quote": "**Explanation:** Rackham emphasizes preventing avoidable objections through better need investigation and more relevant capability presentation, rather than relying primarily on objection-handling techniques.",
+   "why_central": "Listed as a High-priority unique SPIN contribution (line 2402); no rule covers objections."
+  },
+  {
+   "book": "17",
+   "concept": "Commitment appropriate to the decision stage",
+   "line": 1017,
+   "quote": "**Explanation:** Seek a realistic next commitment appropriate to the customer's current decision stage.",
+   "why_central": "SPIN-029 (R+A); RULE-26 classifies advances but does not scale the ask to stage."
+  },
+  {
+   "book": "17",
+   "concept": "Implication inflation (interviewer-generated consequence chains)",
+   "line": 597,
+   "quote": "**Explanation:** Implication inflation occurs when the interviewer progressively adds possible consequences until a modest issue appears strategically critical.",
+   "why_central": "Extension (H) but central safeguard; RULE-17 pushes implication tracing without this guard."
+  },
+  {
+   "book": "17",
+   "concept": "Evidence origin vs substantiation (provenance, temporal status)",
+   "line": 1431,
+   "quote": "The harness must distinguish **the origin of a claim** from **how well the claim has been substantiated**.",
+   "why_central": "Extension; called the most important safeguard in the extraction (section 5)."
+  },
+  {
+   "book": "17",
+   "concept": "Problem significance and buying readiness are orthogonal",
+   "line": 1549,
+   "quote": "A company can experience substantial operational pain and still be a poor immediate sales prospect.",
+   "why_central": "Extension (section 6.1); no rule separates pain from readiness."
+  },
+  {
+   "book": "18",
+   "concept": "Technology adoption life cycle: cohorts need different strategies",
+   "line": 132,
+   "quote": "Moore's emphasis is that strategies effective with one cohort may fail when applied to another.",
+   "why_central": "Foundational Moore model (CTC-001); rules only touch innovators as a caveat."
+  },
+  {
+   "book": "18",
+   "concept": "The chasm as a structural change in purchasing logic",
+   "line": 258,
+   "quote": "**Explanation:** The chasm is not simply a temporary reduction in sales growth. It represents a structural change in what customers require before they adopt.",
+   "why_central": "Book's titular concept (CTC-006, MOORE); no rule diagnoses a chasm transition."
+  },
+  {
+   "book": "18",
+   "concept": "Referenceability is relational, not brand prestige",
+   "line": 969,
+   "quote": "The strategic value of a customer reference depends on whether subsequent buyers consider that customer's experience relevant to their own situation.",
+   "why_central": "CTC-021 (MOORE); RULE-04 uses reference behavior for segmentation, not for customer selection."
+  },
+  {
+   "book": "18",
+   "concept": "A pilot customer is not a beachhead",
+   "line": 850,
+   "quote": "A pilot customer may be excellent for discovering requirements while being strategically unsuitable as the foundation of a market.",
+   "why_central": "CTC-019, flagged 'critical' for the OS (line 834)."
+  },
+  {
+   "book": "18",
+   "concept": "Partners and allies assemble the whole product",
+   "line": 1310,
+   "quote": "**Explanation:** The company need not build every element of the whole product itself. It must, however, ensure that necessary complementary elements are available and work together.",
+   "why_central": "CTC-027 (MOORE); RULE-29 implies the company bundles everything itself."
+  },
+  {
+   "book": "18",
+   "concept": "Bowling-alley adjacent expansion",
+   "line": 1566,
+   "quote": "The underlying logic is that winning one market should make winning another easier.",
+   "why_central": "CTC-033 (MOORE + MOORE-EXT); no rule covers expansion after the beachhead."
+  },
+  {
+   "book": "18",
+   "concept": "Market accessibility and distribution compatibility",
+   "line": 722,
+   "quote": "**Explanation:** The company must be able to reach customers through channels that are compatible with how those customers evaluate and purchase enterprise solutions.",
+   "why_central": "CTC-016 (MOORE); distribution is one of Moore's nine factors and is absent from RULE-06."
+  },
+  {
+   "book": "18",
+   "concept": "Pragmatists need credible outcomes and peer evidence",
+   "line": 206,
+   "quote": "**Explanation:** Pragmatists primarily want dependable improvements to meaningful organizational problems. The more disruptive the technology, the more important credible outcomes, dependable implementation and evidence from relevant peers become.",
+   "why_central": "CTC-004 (MOORE); the rules use 'pragmatist' but never define the buyer type."
+  },
+  {
+   "book": "19",
+   "concept": "Positioning precedes storytelling",
+   "line": 64,
+   "quote": "Dunford explicitly distinguishes positioning from storytelling: a compelling narrative cannot compensate for a poorly understood target customer, irrelevant differentiation or an incorrectly defined competitive landscape.",
+   "why_central": "Section 2.1 premise; no rule says the pitch consumes a fixed positioning."
+  },
+  {
+   "book": "19",
+   "concept": "Enable a decision rather than maximize persuasion",
+   "line": 323,
+   "quote": "- **Explanation:** An effective narrative helps customers navigate competing approaches and make an appropriate decision, including deciding not to purchase.",
+   "why_central": "SP-PR-002 (DUN); the rules frame narratives as reframing and persuasion."
+  },
+  {
+   "book": "19",
+   "concept": "No-decision / indecision is distinct from status quo",
+   "line": 515,
+   "quote": "- **Explanation:** Choosing to retain an existing solution differs from abandoning an evaluation because making a new decision feels too risky.",
+   "why_central": "SP-CF-003 (DUN-EXT); RULE-07 merges inaction into the status quo."
+  },
+  {
+   "book": "19",
+   "concept": "Value vs objection handling",
+   "line": 610,
+   "quote": "- **Explanation:** Some capabilities primarily remove purchasing barriers rather than provide a reason to choose the product.",
+   "why_central": "SP-VC-004 (DUN-EXT); objection handling is one of the eight pitch components and no rule covers it."
+  },
+  {
+   "book": "19",
+   "concept": "The ask: next step matched to buying stage",
+   "line": 942,
+   "quote": "- **Explanation:** Conclude with an action appropriate to the customer's readiness and evaluation stage.",
+   "why_central": "SP-CT-004 (DUN), the eighth pitch component."
+  },
+  {
+   "book": "19",
+   "concept": "Conversation, not monologue",
+   "line": 657,
+   "quote": "- **Explanation:** Use the narrative as a structure for two-way discussion, allowing customers to provide context, objections and corrections.",
+   "why_central": "SP-PT-001 (DUN) presentation technique."
+  },
+  {
+   "book": "19",
+   "concept": "Commercial relevance depends on customer fit",
+   "line": 349,
+   "quote": "- **Explanation:** A product's strongest value proposition may be irrelevant to organizations that do not experience the conditions making it valuable.",
+   "why_central": "SP-PR-004 (DUN); this supports disqualifying accounts, which no rule covers."
+  },
+  {
+   "book": "19",
+   "concept": "Proof matched to the specific claim",
+   "line": 724,
+   "quote": "- **Explanation:** Evidence must substantiate the specific claim being made rather than merely demonstrate general product credibility.",
+   "why_central": "SP-EV-001 (DUN/HAR); proof is a pitch component, and no rule matches proof to claims."
+  }
+ ]
+}
