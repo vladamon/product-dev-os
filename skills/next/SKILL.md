@@ -50,7 +50,7 @@ Report the **furthest stage reached** and any **gaps behind it**.
 | 0 Choose | No project docs; ideation or triage file nearby, or only a field engagement (report its directive) |
 | 1 Understand | `assumptions.md` or `audit.md` exists |
 | 2 Challenge | a `*-critique.md` exists |
-| 3 Money & reach | `business-model.md` and/or `go-to-market.md` exist |
+| 3 Money & reach | `business-model.md`, `go-to-market.md` and/or `positioning.md` exist (positioning: note `beachhead`, `narrative_status`, advances) |
 | 4 Test | a `*-experiment.md` exists (note `verdict`) |
 | 5 Define | `product-model.md` without `[deferred]` Core Objects; journeys exist |
 | 6 Architect | `architecture.md` exists |
@@ -88,6 +88,8 @@ Run every check; report findings as warnings.
 **Launch without measurement:** a launch file exists but no telemetry file → `⚠ Launch can't be judged — run product:measure`
 
 **Post-launch without fit review:** launch Results recorded more than 28 days ago and no pmf file since → `⚠ Run product:pmf — four weeks of usage is enough for a first read`
+
+**Positioning drift (ENT-RULE-30):** `positioning.md` `updated` is newer than `go-to-market.md`, or its Kernel/Beachhead/Positioning changed after the Narrative → `⚠ Positioning changed after [go-to-market | narrative] — review it (product:gtm / product:position narrative)`. A positioning with ≥5 pitch-log conversations and 0 advances → `⚠ No advances in [N] conversations — run the adversarial pass before pitching again`.
 
 **Check-in staleness:** an active plan or recorded launch exists and the latest check-in is older than 7 days (or none exists) → `⚠ No check-in in [N] days — run product:checkin`
 

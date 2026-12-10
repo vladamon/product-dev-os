@@ -21,6 +21,7 @@ For the structure of a single feature inside an existing codebase, use `recipes/
 
 - Product model: core objects, lifecycle states, roles (or audit report for an existing codebase)
 - Business model if it exists: price point and per-user cost assumptions
+- Enterprise positioning (`docs/product/positioning.md`) if it exists: the whole-product list — items marked `partner` or `service` are capabilities you don't build or buy (ENT-RULE-29)
 - Codebase signals: manifests, lockfiles, hosting and CI config
 - `docs/playbooks.md` → "Stack profiles": deployment rubric and arche-ui profile-fit check
 

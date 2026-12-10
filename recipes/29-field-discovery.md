@@ -58,13 +58,15 @@ The guide is a map of nodes to cover across the engagement, not a list to read i
 | C4 Artifacts | sheets, forms, boards, chat groups, paper | "Could you show me the sheet you use for that?" | 14 |
 | C5 Exceptions & failures | breakdowns, urgent bypasses, recovery | "Tell me about the last time that went wrong." | 13 |
 | C6 Workarounds & spend | shadow tools, extra people, paid tools, hours | "Who built that? How long does keeping it up take each week?" | 15, 06 |
-| C7 Frequency, cost, risk, switching pressure | how often, hours, money, errors, consequences, whether they have tried or wanted to change | "How many times last month? What did the worst one cost? Have you tried to change how it's done?" | 10 |
-| C8 People & buying | user, champion, approver, payer, blocker | "When you last took on a new tool, who decided and who paid?" | 16 |
+| C7 Frequency, cost, risk, switching pressure | how often, hours, money, errors, consequences that happened (implications: delays, fees, escalations — their numbers, never the founder's estimate), whether they have tried or wanted to change | "How many times last month? What did the worst one cost? What happened downstream because of it? Have you tried to change how it's done?" | 10; ENT-17 |
+| C8 People & buying | user, champion, approver, payer, blocker; who they check with before buying (reference community) | "When you last took on a new tool, who decided and who paid? Who did you ask about it before deciding?" | 16; ENT-04, 19, 37 |
 | C9 Switching history | past switches or refusals; the four forces | "What did you use before? What finally made you change?" | 17 |
 | C10 Key-person dependency | memory, judgment, evening labor of one person | "What happens if you're away for a week?" | 23 |
 | C11 Commitment | the next step they'll give time, data, or access for | "Could you send me the last three [files] so I can see the real thing?" | 28 |
 
 Priority per node: `must` (every participant), `should`, `if-opened`.
+
+**Enterprise engagements** (several people decide, someone else pays — the input to `product:position`): the Participants table's *Stakeholder roles* use `economic buyer · technical evaluator · user · Mobilizer · Skeptic · Blocker · contact`. A Mobilizer needs an `L5 commit` action in their own company (arranged a meeting with the budget owner, wrote an internal case, gave data access); a friendly insider without one is a `contact` (ENT-RULE-19, 20). Add a **Stakeholder map** to the engagement: who wants what, and where they disagree (ENT-RULE-21, Experimental: a warning, never a gate).
 
 ## Mode: prep
 

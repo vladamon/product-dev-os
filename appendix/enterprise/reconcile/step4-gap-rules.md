@@ -173,6 +173,7 @@ approval for one workflow at two design partners", not "become the standard".
 
 ## 5. Totals after step 4
 
-42 rules: 30 rewritten or kept from the doctrine, plus 12 new. By confidence: High 12 + 5 new = 17, Medium 11 + 4
-new = 15, Experimental 7 + 3 new = 10. Amendments don't change their rule's confidence, except 11, which stays
+42 rules: 30 rewritten or kept from the doctrine, plus 12 new. By confidence: High 12 + 4 new = 16, Medium 11 + 4
+new = 15, Experimental 7 + 4 new = 11 (new: H 33, 37, 39, 42 · M 32, 36, 38, 41 · X 31, 34, 35, 40). *(Totals
+corrected 2026-12-10 in the step 5 fidelity review; the per-rule values were right.)* Amendments don't change their rule's confidence, except 11, which stays
 Experimental.

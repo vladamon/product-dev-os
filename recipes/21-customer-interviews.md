@@ -45,7 +45,7 @@ Tag every question with the assumption it informs.
 | Block | Purpose | Example |
 |---|---|---|
 | Situation | Establish real, recent behavior | "Tell me about the last time you [situation]. Walk me through it." `[A1]` |
-| Consequence | Cost of the problem | "What happened as a result? How long did it take?" `[A1]` |
+| Consequence | Cost of the problem — consequences that happened, in their numbers; never propose one ("so that must cost you…") | "What happened as a result? How long did it take?" `[A1]` |
 | Workaround & spend | What they already do/pay | "What have you tried? Paid for? Why did you stop?" `[A2]` |
 | Priority | Where it ranks | "Where does this sit among the problems you're dealing with this month?" `[A1]` |
 | Commitment | Currency, not compliments | "Who else deals with this — could you introduce me?" `[A4]` |

@@ -23,7 +23,7 @@ If the riskiest assumption is invalidated by a cheap experiment, you save weeks 
 - Optional: prior experiments under `docs/specs/*-experiment.md`
 - Optional: critique (suggested cheapest test), `business-model.md` (price to pre-sell at), `go-to-market.md` (channels to smoke-test)
 
-## The six lightweight methods
+## The seven lightweight methods
 
 Match the method to the assumption type. Pick exactly one method per experiment — combinations dilute the signal.
 
@@ -35,8 +35,9 @@ Match the method to the assumption type. Pick exactly one method per experiment 
 | **Fake door** | Demand ("would they click / sign up?") | The feature lives inside an existing product. | 1–3 days |
 | **Smoke test** | Distribution ("can we reach them at all, at what cost?") | The channel is the real risk. Paid ads, community posts, or cold outreach to a defined list. | 3–7 days |
 | **Pre-sale** | Viability ("will they pay, and how much?") | Before building: ask for money, a refundable deposit, a paid pilot, or a signed letter of intent. Strongest signal for B2B and higher prices. | 1–2 weeks |
+| **Live pitch test** | Distribution ("does this narrative move qualified buyers?") | Enterprise track, after `product:position narrative`. Run the narrative with N qualified buyers in the beachhead; count outcomes as advance (`L5 commit`/`L5 paid`) · continuation · no-decision · lost. Only advances count toward the threshold; clicks and sign-ups never do (ENT-RULE-25, 26). All evidence is `POST`: it can validate the narrative, never the problem. | 2–4 weeks |
 
-If none of the six fit, the assumption is probably too vague to test. Sharpen it.
+If none of the seven fit, the assumption is probably too vague to test. Sharpen it.
 
 Sign-ups and "I'd pay for that" are not pre-sales. Only a payment, a deposit, or a signed commitment with a price counts.
 
@@ -48,7 +49,7 @@ Ask one at a time.
 
 1. **Which assumption are we testing?** Read it back from `assumptions.md` with its ID. If multiple are high-risk, pick the one whose invalidation would kill the most downstream work.
 2. **What would "validated" look like?** A specific, observable signal. Not "people seem interested" — "at least 5 of the next 20 people I show this to sign up for early access", or "3 of 15 prospects pay a $50 deposit".
-3. **What method fits — landing page / concierge / wizard of oz / fake door / smoke test / pre-sale?**
+3. **What method fits — landing page / concierge / wizard of oz / fake door / smoke test / pre-sale / live pitch test?**
 4. **What is the time budget?** Hard maximum. If the experiment overruns, the answer is "inconclusive" — not "let me extend it."
 5. **What will the verdict change?** If validated → proceed. If invalidated → kill / pivot. If inconclusive → redesign or waive explicitly.
 
@@ -87,7 +88,7 @@ A[n] — [verbatim from assumptions.md]
 If [we do X], then [we'll observe Y], which would [validate / invalidate] the assumption.
 
 ## Method
-[One of the six]
+[One of the seven]
 
 ## Setup
 [Concrete description of what's built / shown / sent / offered, including price for pre-sales]
@@ -133,7 +134,7 @@ The experiment is complete when the verdict is filled in with evidence. "Validat
 ## Checklist
 
 - [ ] Assumption is copied verbatim from `assumptions.md`, with its ID
-- [ ] Method is one of the six (not a combination)
+- [ ] Method is one of the seven (not a combination)
 - [ ] Success threshold is observable and specific
 - [ ] Time budget is a hard maximum with a conclude-by date
 - [ ] False positive guard is named (pro)

@@ -20,6 +20,7 @@ Based on Ryan Singer's Shape Up (Basecamp). The key insight: instead of asking "
 - Product model (so the pitch is grounded in the domain)
 - Any context from `docs/intake/`, Linear issues, Slack threads, or specified files
 - Journey maps if the feature touches a known journey
+- Enterprise positioning (`docs/product/positioning.md`) if it exists — differentiating attributes and whole-product gaps
 
 ## Lite version (5 questions)
 
@@ -58,6 +59,7 @@ You could hand this pitch to someone else and they could build the right thing w
 3. Are the done criteria verifiable? Each one should pass a yes/no test.
 4. Are the rabbit holes things that would genuinely tempt the implementer? If not, they're not real rabbit holes.
 5. Is the problem statement describing a situation, not a missing feature?
+6. (Enterprise track) Which differentiating attribute does this strengthen, or which whole-product gap does it close? Request volume alone isn't a reason (ENT-RULE-28).
 
 ## Checklist
 

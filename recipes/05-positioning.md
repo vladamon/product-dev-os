@@ -24,6 +24,7 @@ Positioning prevents product sprawl.
 - Discovery findings if available (recipe 03)
 - Critique (`docs/specs/*-critique.md`) — researched alternatives pre-populate "Main alternative" and "Differentiation"
 - Go-to-market (`docs/product/go-to-market.md`) — "Primary user" must match the beachhead ICP, or the mismatch is resolved explicitly
+- Enterprise positioning (`docs/product/positioning.md`, `product:position`) — when it exists, its Category, beachhead, main alternative, differentiating attributes and value themes fill this section, and its exclusions fill Non-Goals. Skip the interview; show the fields and ask only what changed.
 
 ## Interview Questions
 

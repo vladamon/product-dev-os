@@ -86,7 +86,7 @@ Wait for confirmation.
 
 Read `recipes/03b-experiment.md` and follow the lite or pro set.
 
-- **Method selection — always:** show the six-method table from the recipe; match method to assumption type. Viability rows ("they will pay") default toward **pre-sale**; distribution rows toward **smoke test**.
+- **Method selection — always:** show the seven-method table from the recipe; match method to assumption type. Viability rows ("they will pay") default toward **pre-sale**; distribution rows toward **smoke test**; narrative rows from `product:position` (Source `position`) toward **live pitch test**, with the tally read from the Pitch log in `positioning.md`.
 - **Cheapest viable version — always push:** "Is there a version of this that's half the work and still gives signal?"
 - **Verdict criteria — always elicit before running:** the numeric or observable signal for validated vs. invalidated. If the founder cannot state it, the experiment is unrunnable — push back.
 
@@ -157,7 +157,7 @@ Point-in-time. One file per experiment; only Results, Verdict, What this changes
 ## Rules
 
 - An assumption that can't produce a binary verdict is not testable. Sharpen it before designing.
-- The method is one of the six — combinations dilute the signal.
+- The method is one of the seven — combinations dilute the signal.
 - The success threshold is set before the experiment runs, never interpreted after. Reject "we'll see how it feels."
 - For "will they pay", asking people is not a test — money, a deposit, or a signed commitment is.
 - If the experiment turns into a real product build, it is no longer an experiment — flag it and redirect to `product:shape`.

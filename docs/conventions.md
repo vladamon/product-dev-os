@@ -13,7 +13,7 @@ Every skill belongs to exactly one stage. `product:next` routes by stage; `docs/
 | 0 | Choose | `choose` | What should I work on at all? | `ideate` (no idea yet), `triage` (too many projects) |
 | 1 | Understand | `understand` | Who has what problem, really? | `discover` (new), `audit` (existing), `interview` (evidence for an idea), `field` (find the opportunity inside a client's or segment's operations — before any idea) |
 | 2 | Challenge | `challenge` | Is this idea any good? What kills it? | `critique` |
-| 3 | Money & reach | `money-reach` | Can it pay? Can I reach buyers? | `viability`, `gtm` |
+| 3 | Money & reach | `money-reach` | Can it pay? Can I reach buyers? | `viability`, `gtm`, `position` (selling to organisations: kernel, beachhead, positioning, sales narrative) |
 | 4 | Test | `test` | Is the riskiest assumption true? | `experiment` |
 | 5 | Define | `define` | What is the product's world? | `model`, `journey` |
 | 6 | Architect | `architect` | What do I build it with? | `stack` |
@@ -166,7 +166,7 @@ skill: product:discover
 | ID | `A1`, `A2`, … — next unused number, never reused, never renumbered | whoever adds the row |
 | Type | `desirability` · `viability` · `feasibility` · `usability` · `distribution` · `trust` | adder |
 | Risk | `high` · `medium` · `low` | adder; changed later only with founder confirmation |
-| Source | `discover` · `audit` · `critique` · `interview` · `field` · `viability` · `gtm` · `stack` · `experiment` · `founder` | adder |
+| Source | `discover` · `audit` · `critique` · `interview` · `field` · `viability` · `gtm` · `position` · `stack` · `experiment` · `founder` | adder |
 | Evidence | short summary + link, e.g. `4/5 interviews: pays VA $400/mo → docs/research/…-synthesis.md` | interview, field, experiment, critique, viability, gtm |
 | Test | method + link to experiment/kit file | experiment, interview |
 | Verdict | blank · `pending` · `validated` · `invalidated` · `inconclusive` · `waived — <reason>` | experiment (`record`), or the founder by hand (waiver) |
@@ -196,12 +196,13 @@ Escape `|` inside cells as `\|`.
 | `docs/ideas/YYYY-MM-DD-ideation.md` (cwd) | point-in-time | `ideation` | ideate | discover, triage |
 | `docs/triage/YYYY-MM-DD-triage.md` (cwd) | point-in-time | `triage` | triage | checkin, next |
 | `docs/product/product-model.md` | living | `product-model` | discover (seed), model | most skills |
-| `docs/product/assumptions.md` | living | `assumptions` | discover (or experiment, seeding it for an audited product); updated by critique, interview, viability, gtm, stack, experiment | experiment, shape, next, critique, model |
+| `docs/product/assumptions.md` | living | `assumptions` | discover (or experiment, seeding it for an audited product); updated by critique, interview, viability, gtm, position, stack, experiment | experiment, shape, next, critique, model |
 | `docs/product/audit.md` | living | `audit` | audit | model, stack, viability, launch |
 | `docs/product/glossary.md` | living | `glossary` | model | spec, build |
 | `docs/product/information-architecture.md` | living | `information-architecture` | model | spec |
 | `docs/product/business-model.md` | living | `business-model` | viability | gtm, model, triage, measure, pmf, checkin |
 | `docs/product/go-to-market.md` | living | `go-to-market` | gtm | launch, model, measure, pmf, checkin |
+| `docs/product/positioning.md` | living (Pitch log and Counter-evidence append-only) | `positioning` | position | model, gtm, experiment, shape, stack, next |
 | `docs/product/architecture.md` | living | `architecture` | stack | build, plan |
 | `docs/product/journeys/<name>.md` | living | `journey` | journey | spec, measure |
 | `docs/product/journeys/<slug>-telemetry.md` | living | `telemetry` (`scope: feature`) | measure | reflect, launch |
@@ -238,6 +239,7 @@ Escape `|` inside cells as `\|`.
 | pmf | `verdict`, `decision`, `next_review` |
 | research-synthesis | `sources`, `source_phase` (pre-launch/post-launch) |
 | field-engagement | `scope` (client/segment), `directive` |
+| positioning | `beachhead`, `category_type` (existing/subcategory/new), `narrative_status` (none/draft/testing/validated), `advances`, `continuations`, `no_decisions`, `losses` |
 | field-session | `pitch_exposed`, `evidence_counts`, `next_action` |
 | field-synthesis | `scope`, `decision` (CONTINUE_INTERVIEWING/DECOMPOSE_OPPORTUNITY/TEST_ASSUMPTION/HALT_FOR_TECHNICAL_SPIKE/PIVOT), `target_opportunity` |
 | checkin | `commitments_total`, `commitments_done`, `missed_week`, `missed_streak`, `energy`, `user_contacts`, `mvp_exists` |

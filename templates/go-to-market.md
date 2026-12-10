@@ -22,6 +22,8 @@ related:
 **Trigger:** [event that makes them look for a solution now]
 **Budget:** [who pays, from where]
 **Not the beachhead (yet):** [segments deliberately excluded]
+**Reference community (enterprise):** [who they check with before buying — from positioning.md]
+**Use case (enterprise):** [the one use case — from positioning.md]
 
 ## Watering Holes
 

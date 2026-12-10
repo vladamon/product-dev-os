@@ -48,6 +48,14 @@ Before it becomes canon, fix:
 The notes "B2B Strategy OS" (two identical saves) are the v2 answer saved afterwards. Both are ticked: untick it before the next
 run, or its text gets cited in place of the books.
 
+## Status (2026-12-10): reconciled and implemented
+
+The doctrine was reconciled in four steps (`reconcile/`: IDs and evidence mapping, provenance re-verified against
+the book files, mapping onto real recipes, gap rules) and is now in the OS as `recipes/31-enterprise-doctrine.md`
+(42 rules), `recipes/32-enterprise-positioning.md` and `product:position`. Decision and departures from the
+doctrine text: `docs/notes/2026-12-10-enterprise-positioning-doctrine.md`. Issue 3 below was resolved by the
+doctrine run; the cited-as-evidence and weight issues were handled by step 2's independent provenance check.
+
 ## Known issues in this round (read before the doctrine step)
 
 1. **The prompt is a source, so it is cited as evidence.** The synthesis was run as "Examine 1st prompt from sources

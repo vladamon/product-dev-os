@@ -71,6 +71,7 @@ If `docs/product/product-model.md` exists:
    - Latest `docs/specs/*-critique.md` — competitive landscape and alternatives → pre-populate **Main alternative** and **Differentiation**; fatal/serious lenses → candidate **Non-Goals**
    - `docs/research/*-synthesis.md` — patterns → pre-populate **Opportunities** (recipe 04) with evidence
    - `docs/product/go-to-market.md` — beachhead ICP → **Primary user** must match it; flag a mismatch
+   - `docs/product/positioning.md` (enterprise, `product:position`) — when it exists, its Category, beachhead, main alternative, attributes and value themes fill **Positioning**, and its exclusions fill **Non-Goals** (recipe 05): show them and ask only what changed
    - `docs/product/business-model.md` — who pays vs who uses → **User Roles**
 **5. TypeScript types:** look for `*.types.ts`, `types/`, `interfaces/` — extract domain object candidates
 

@@ -14,6 +14,7 @@ Every sequence respects the Step 0 gates: followed in order, no playbook needs `
 | "I want to start something but have no idea what" | [9. No idea yet](#9-no-idea-yet) |
 | "I'm meeting a client / small businesses — is there a product in how they work?" | [20. Client discovery](#20-client-discovery) |
 | "Is this idea any good?" — mine, or one a friend brought me | [10. Judge an idea](#10-judge-an-idea) |
+| "I sell to companies — which segment first, how do I position against what they use, what do I say in the meeting?" | [21. Enterprise positioning](#21-enterprise-positioning) |
 | "Someone handed me a clear, ready-made idea and I intend to build it" | [3. Handed-over idea](#3-handed-over-idea) |
 | "Brand-new idea, I want to do this properly end to end" | [6. New idea, full validation](#6-new-idea-full-validation) |
 | "Will anyone pay? How do I price it? Can it replace my salary?" | [11. Money questions](#11-money-questions) |
@@ -32,6 +33,7 @@ Every sequence respects the Step 0 gates: followed in order, no playbook needs `
 | "I launched and nobody came" | [16. Nobody came](#16-nobody-came) |
 | "I have users but I'm not sure it's working — persevere, pivot, or quit?" | [17. Fit or quit](#17-fit-or-quit) |
 | "Drowning in feature requests and feedback" | [18. Feedback flood](#18-feedback-flood) |
+| "Enterprise demos get praise but deals stall; every customer wants custom work" | [21. Enterprise positioning](#21-enterprise-positioning) |
 | **Any time** | |
 | "I'm stuck, lost momentum, or keep building instead of selling" | [19. Stuck](#19-stuck) |
 | "Where was I?" | [8. Reorientation](#8-reorientation) |
@@ -380,6 +382,33 @@ Run `product:next`. Read-only, writes nothing, safe any time. Reports stage, gap
 
 ---
 
+## 21. Enterprise positioning
+
+**Situation:** You sell to organisations. Several people decide, someone else pays, and the real competitor is a spreadsheet, an internal script, or doing nothing. You need to choose the first segment, position against what buyers actually use, and know what to say and ask for in the meeting. Or: demos get praise, deals stall, and every customer wants custom work.
+
+| Step | Run | Why | Recipes |
+|---|---|---|---|
+| 1 | Evidence first: `product:field prep` with an enterprise engagement (roles, stakeholder map), or `product:interview prep` if you already have assumptions → conversations → `product:field synthesize` / `product:interview synthesize` | `product:position position` refuses without an evidence source: alternatives must be what buyers actually use (ENT-RULE-07) | 21 or 29, 30 |
+| 2 | `product:discover using <synthesis>` (skip if `product-model.md` and `assumptions.md` exist) | Seeds the Product Promise the `kernel` gate reads | 01, 02 |
+| 3 | `product:position kernel` | One obstacle, a guiding policy, a proximate objective, ≥3 exclusions | 31, 32 |
+| 4 | `product:position beachhead` | Segment × one use case, reference community, Moore's four gates; pilots marked `pilot only` | 31, 32 |
+| 5 | `product:position position` (pro once you've had real conversations) | Alternatives → attributes → value → best fit → category; feasibility rows for unverified capabilities | 31, 32 |
+| 6 | `product:model` and `product:gtm` | Copy the Positioning fields and exclusions into the model, and the beachhead into go-to-market — each skill owns its file | 05, 23 |
+| 7 | `product:position narrative` | Insight, setup before follow-through, proof per claim, the ask per stage; adds the narrative row | 31, 32 |
+| 8 | `product:experiment` — method *live pitch test* | N qualified buyers, threshold in advances. `narrative` writes its row with Risk `high`, so the experiment gate opens | 03b |
+| 9 | Conversations; `product:position record` after each | Advance (`L5 commit`/`L5 paid`) · continuation · no-decision · lost; objections classified; counter-evidence kept | 31, 32 |
+| 10 | `product:experiment record` | Verdict on the narrative; then `product:shape` for whole-product gaps, or a pre-sale / bounded pilot | 03b, 09 |
+
+**Stop condition:** the live pitch test is validated (advances at the threshold), or the pivot interrupt fires: no segment passes the gates, buyers name only "nothing, it's fine", or ≥5 qualified conversations bring zero advances.
+
+**Notes**
+- A pilot with a large account is not a beachhead unless its peers share the problem (ENT-RULE-36). Run it as a bounded pilot (recipe 30 §8b) and keep looking for the reference community.
+- Post-pitch evidence validates the narrative, never the problem (recipe 30 §2). If the problem itself is in doubt, go back to step 1.
+- A promise ("I'll introduce you to security") is a continuation until it happens.
+- Experimental rules (category creation, buying-group conflicts, objections as evidence…) warn, never block. Their source trail: `appendix/enterprise/reconcile/`.
+
+---
+
 ## Stack profiles: seeding from arche-ui
 
 For frontend projects there is a companion repo — **arche-ui**
@@ -457,6 +486,7 @@ skills and run `review-changes` on the diff before handing back.
 | 2 | `product:critique` | 20 | none (warm mode if `assumptions.md` exists) | `docs/specs/…-critique.md`; critic rows in `assumptions.md` |
 | 3 | `product:viability` | 22 | `assumptions.md` or `audit.md` + Product Promise/Primary Users | `docs/product/business-model.md`; viability rows |
 | 3 | `product:gtm` | 23 | Product Promise + Primary Users non-deferred | `docs/product/go-to-market.md`; distribution rows |
+| 3 | `product:position` | 31, 32 | kernel: Product Promise · beachhead: kernel · position: beachhead + an evidence source · narrative: positioning · record: narrative + notes | `docs/product/positioning.md`; rows with Source `position` |
 | 4 | `product:experiment` | 03b | ≥1 untested high-risk row (audited product with no map: seeds one) | `docs/specs/…-experiment.md`; Test/Verdict in `assumptions.md` |
 | 5 | `product:model` | 04, 05, 06, 08 | `assumptions.md` or `audit.md` exists | `product-model.md`, `glossary.md`, `information-architecture.md` |
 | 5 | `product:journey` | 07 | product model with core objects non-deferred | `docs/product/journeys/<name>.md` |

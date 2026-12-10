@@ -153,6 +153,8 @@ Next review: [date] — flip if [threshold]
 Recommended next step:
   [Too early]:        product:gtm — reach [N] active users in the ICP by [date]; no new features
   [Persevere-narrow]: product:gtm (narrow ICP to [segment]), then product:shape "[next slice for that segment]"
+                      (enterprise, positioning.md exists: product:position beachhead to expand along ONE axis —
+                       adjacent segment, same use case, or new use case, same segment; ENT-RULE-38)
   [Iterate core]:     product:interview synthesize (why value isn't landing), then product:shape "[core change]"
   [Pivot]:            product:discover with the new framing ([pivot type]) — or product:critique on it first
   [Kill]:             execute the shutdown plan; product:triage to choose what's next

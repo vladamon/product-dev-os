@@ -38,6 +38,8 @@ None. Other recipes and skills read this one.
 
 The switch out of `PROBLEM_DISCOVERY` freezes all evidence gathered so far as `PRE` (DOC-RULE-26). Everything after is `POST`: kept, levelled, excluded from problem validation; post-pitch praise and intent pass the commitment filter (DOC-RULE-28). A session never switches back.
 
+**What `POST` evidence can validate.** A narrative or positioning hypothesis — never a problem hypothesis. Praise after a pitch stays L0 either way. (Adopted 2026-12-10 for the enterprise track; `recipes/31-enterprise-doctrine.md` §2, ENT-RULE-16.)
+
 ## 3. Evidence ladder
 
 Every extracted evidence item gets exactly one level.
@@ -68,6 +70,8 @@ Every extracted evidence item gets exactly one level.
 - Praise followed at once by a scarce-resource commitment is L5 (DOC-RULE-03 exception). Praise alone stays L0 even if repeated.
 - `POST` items keep their level but are **excluded from problem validation** (DOC-RULE-26). Positive feedback, praise, or intent given after a pitch is L0/L1 unless paired with a commitment (L4 artifact shown / L5 data handed over, money, time, signed pilot) (DOC-RULE-28).
 - **Paraphrased notes cap at L3** — the founder's memory of a quote is not the quote. Exception: an artifact the founder confirms they saw (debrief question 4) is L4. *(OS addition, not in the doctrine.)*
+- **L5 qualifier (optional here, required in `product:position`).** `L5 commit` = access, data, a decision-maker's calendar time, an internal action taken for you. `L5 paid` = money moved, a signed contract or paid pilot. Plain `L5` stays valid in field artifacts. *(Adopted 2026-12-10, recipe 31 §2.)*
+- **A stated want is L1.** "We need X" is L1 unless paired with a commitment. **A promised step is L1** until it happens; then it is L5 `commit`. *(Recipe 31 §2.)*
 
 ## 4. The 30 rules — with enforcement points
 
@@ -195,7 +199,7 @@ Each concept gets desirability / feasibility / viability assumptions and a solo 
 
 ## 8b. Bounded pilot (client scope, synthesis §22)
 
-Written only for a `client-validated` target after a permitted mode switch: commercial hypothesis · operational success criteria (numbers from their severity data) · what the client contributes (data, staff time, money — price as a commitment threshold) · duration and exit · what the founder delivers by hand vs. software (GAP-5). Runs through `product:experiment` (concierge or pre-sale).
+Written only for a `client-validated` target after a permitted mode switch: commercial hypothesis · beachhead relevance (does this client's reference community share the problem, or is it `pilot only` — ENT-RULE-36) · operational success criteria (numbers from their severity data) · what the client contributes (data, staff time, money — price as a commitment threshold) · duration and exit · what the founder delivers by hand vs. software (GAP-5). Runs through `product:experiment` (concierge or pre-sale).
 
 ## 9. Gaps from the doctrine — how this OS closes them
 

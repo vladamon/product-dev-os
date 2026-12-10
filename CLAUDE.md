@@ -23,6 +23,7 @@ Gated skills run a Step 0 prerequisite check and refuse with a specific "run X f
 | 2 Challenge | `product:critique` | "Is this idea any good?" — landscape research, 7 lenses (lite) / 11 (pro), pre-mortem, Pursue/Sharpen/Park/Kill |
 | 3 Money & reach | `product:viability` | Pricing, ramen math, unit economics, funding path — "does the math work?" |
 | 3 Money & reach | `product:gtm` | Beachhead ICP, watering holes, channel bullseye, first-10-customers plan, messaging |
+| 3 Money & reach | `product:position` | Selling to organisations — `kernel` (Rumelt) · `beachhead` (Moore's gates) · `position` (Dunford, every claim vs a named alternative) · `narrative` (setup → follow-through, proof per claim) · `record` (advances vs continuations). Enforces the 42-rule enterprise doctrine (recipe 31) |
 | 4 Test | `product:experiment` | Cheapest test for the riskiest assumption (6 methods incl. pre-sale); `record` the verdict |
 | 5 Define | `product:model` | Objects, states, glossary, IA, positioning, non-goals |
 | 5 Define | `product:journey` | Map one user flow with failure states, before screens |
@@ -43,7 +44,7 @@ Gated skills run a Step 0 prerequisite check and refuse with a specific "run X f
 hooks/           ← hooks.json — PostToolUse on Skill → scripts/log-skill-usage.sh
 scripts/         ← usage logger (log path from PRODUCT_OS_USAGE_LOG); check-conformance.sh — run before committing a skill, recipe or conventions change
 skills/          ← one directory per skill: skills/<name>/SKILL.md (frontmatter name = short name)
-recipes/         ← knowledge base — authoritative process docs read by skills (00–30, 03b; 30 = discovery doctrine rulebook)
+recipes/         ← knowledge base — authoritative process docs read by skills (00–32, 03b; 30 = discovery doctrine rulebook; 31 = enterprise positioning doctrine rulebook)
 templates/       ← living-document templates filled in by skills
 docs/            ← conventions.md (contract), playbooks.md (situations), notes/ (decisions), superpowers/specs/ (designs)
 ```
@@ -77,11 +78,16 @@ Every track passes the gates in order. A high-risk assumption not worth testing 
 product:field prep → [rehearse] → [conversation, optional live copilot] → product:field debrief (each session) → product:field synthesize (every 3–5 sessions) → directive → TEST_ASSUMPTION: product:discover using <synthesis> → product:experiment (concierge / pre-sale)
 ```
 
+**Enterprise positioning — selling to organisations:**
+```
+[evidence: product:field (enterprise engagement) or product:interview] → product:discover using <synthesis> → product:position kernel → product:position beachhead → product:position position → product:model / product:gtm (copy fields) → product:position narrative → product:experiment (live pitch test) → [qualified conversations; product:position record after each] → product:experiment record
+```
+
 **Always:** `product:next` · `product:checkin` (weekly) · `product:triage` (portfolio)
 
 ## Scenario Playbooks
 
-When the user describes a **situation** rather than naming a skill ("my friend has an idea", "I'm meeting a client — is there a product in their business?", "launched and nobody came", "not sure it's working", "stuck", "too many feature requests", "what stack", "no idea what to build"), consult `docs/playbooks.md` — it maps 20 situations to exact skill sequences that pass every gate without `--skip-gate`. `product:next "<situation>"` does the matching.
+When the user describes a **situation** rather than naming a skill ("my friend has an idea", "I'm meeting a client — is there a product in their business?", "I sell to companies — how do I position this?", "launched and nobody came", "not sure it's working", "stuck", "too many feature requests", "what stack", "no idea what to build"), consult `docs/playbooks.md` — it maps 21 situations to exact skill sequences that pass every gate without `--skip-gate`. `product:next "<situation>"` does the matching.
 
 ## Depth Tiers
 
@@ -111,7 +117,7 @@ product:discover                             ← checks docs/intake/ by default
 ## Artifact Locations
 
 Skills write into the **current project's** `docs/` tree (full map: `docs/conventions.md` §6):
-- `docs/product/` — living documents: product model, assumptions, audit, glossary, IA, business model, go-to-market, architecture, journeys, telemetry
+- `docs/product/` — living documents: product model, assumptions, audit, glossary, IA, business model, go-to-market, positioning (enterprise), architecture, journeys, telemetry
 - `docs/specs/` — point-in-time decisions (date-prefixed): critique, experiment, pitch, build, plan, launch, retro, pmf
 - `docs/screens/` — screen specifications
 - `docs/research/` — interview kits and syntheses; `docs/research/field/<engagement>/` — field engagements (engagement, card, live logs, session debriefs, syntheses)

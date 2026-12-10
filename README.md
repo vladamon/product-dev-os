@@ -47,7 +47,7 @@ Five layers:
 | 0 | Choose | What should I work on at all? | `ideate` · `triage` |
 | 1 | Understand | Who has what problem, really? | `discover` · `audit` · `interview` · `field` |
 | 2 | Challenge | Is this idea any good? What kills it? | `critique` |
-| 3 | Money & reach | Can it pay? Can I reach buyers? | `viability` · `gtm` |
+| 3 | Money & reach | Can it pay? Can I reach buyers? | `viability` · `gtm` · `position` |
 | 4 | Test | Is the riskiest assumption true? | `experiment` |
 | 5 | Define | What is the product's world? | `model` · `journey` |
 | 6 | Architect | What do I build it with? | `stack` |
@@ -168,6 +168,8 @@ Where a skill has more than one mode, every mode is shown. "Pro adds" marks what
 
 **`product:gtm`** — Narrow beachhead ICP → named watering holes → one inner-ring channel checked against your CAC ceiling → first-10-customers plan with real names or places → a one-liner. Adds distribution rows to the assumption map. Pro adds the full channel bullseye, messaging, distribution time budget, and channel experiments. Also the post-launch "nobody came" diagnosis. → `docs/product/go-to-market.md`
 
+**`product:position`** — For selling to organisations, where several people decide and the competitor is often a spreadsheet. Five modes under a 42-rule doctrine distilled from 9 books and checked quote by quote against them (recipe 31). `kernel`: one obstacle, a guiding policy, a proximate objective, real exclusions. `beachhead`: segment × one use case, the community buyers check with, Moore's four gates, pilots kept apart from the beachhead. `position`: alternatives buyers actually use, attributes that beat them, value themes as causal chains, category. `narrative`: insight, setup before follow-through, proof per claim, the ask per stage. `record`: each sales conversation logged as advance, continuation, no-decision or lost. → `docs/product/positioning.md`
+
 ### 4 · Test
 
 **`product:experiment`** — One of six methods (landing page, concierge, wizard of oz, fake door, smoke test, **pre-sale**), threshold set before running, hard time budget. `product:experiment record [slug]` writes the verdict — validated / invalidated / inconclusive — into the assumption map; a row not worth testing gets `waived — <reason>` by hand instead. On an audited product with no assumption map yet, it creates one around the assumption under test. → `docs/specs/…-experiment.md`
@@ -235,6 +237,11 @@ product:audit → product:model → (product:stack) → (product:experiment → 
 product:field prep → [product:field rehearse] → [talk to them; product:field live alongside] → product:field debrief (each conversation) → product:field synthesize (every 3–5) → TEST_ASSUMPTION → product:discover using <synthesis> → product:experiment
 ```
 
+**Enterprise positioning — selling to organisations:**
+```
+[evidence: product:field or product:interview] → product:discover using <synthesis> → product:position kernel → product:position beachhead → product:position position → product:position narrative → product:experiment (live pitch test) → [conversations; product:position record after each] → product:experiment record
+```
+
 **Any time:** `product:next` · `product:checkin` weekly · `product:triage` across projects
 
 Every track passes the gates in order. Two legal shortcuts: a high-risk assumption not worth testing can be waived instead of tested (`Verdict: waived — <reason>` in the assumption map), and `spec` can be skipped when the pitch says "No new screens". The matching playbooks carry the gate notes.
@@ -243,11 +250,11 @@ Every track passes the gates in order. Two legal shortcuts: a high-risk assumpti
 
 ## Scenario playbooks
 
-[`docs/playbooks.md`](docs/playbooks.md) — 20 situations, each an exact sequence that passes every gate:
+[`docs/playbooks.md`](docs/playbooks.md) — 21 situations, each an exact sequence that passes every gate:
 
 | Before building | While building | Launching & after |
 |---|---|---|
-| No idea yet · Client discovery · Judge an idea · Handed-over idea · New idea, full · Money questions · Fast MVP · Portfolio overload | Stack decision · Unfocused build · Build execution · Legacy replacement | Pre-launch tightening · Public launch · Close the loop · Nobody came · Fit or quit · Feedback flood · Stuck · Reorientation |
+| No idea yet · Client discovery · Enterprise positioning · Judge an idea · Handed-over idea · New idea, full · Money questions · Fast MVP · Portfolio overload | Stack decision · Unfocused build · Build execution · Legacy replacement | Pre-launch tightening · Public launch · Close the loop · Nobody came · Fit or quit · Feedback flood · Stuck · Reorientation |
 
 Plus [**Stack profiles**](docs/playbooks.md#stack-profiles-seeding-from-arche-ui): the deployment rubric `product:stack` picks hosting from, and when to seed a Next.js frontend from the arche-ui companion repo instead of designing its architecture from scratch.
 
@@ -288,7 +295,7 @@ Full map with readers and writers: [`docs/conventions.md` §6](docs/conventions.
 
 ```
 docs/product/     living: product-model, assumptions, audit, glossary, information-architecture,
-                  business-model, go-to-market, architecture, journeys/, journeys/*-telemetry
+                  business-model, go-to-market, positioning, architecture, journeys/, journeys/*-telemetry
 docs/specs/       point-in-time: critique, experiment, pitch, build, plan, launch, retro, pmf
 docs/screens/     living screen specs
 docs/research/    interview kits and syntheses; field/<engagement>/ for field discovery

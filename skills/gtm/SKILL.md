@@ -51,7 +51,7 @@ Then STOP.
 
 **1. User-specified files** (`from`, `using`, or natural mention)
 **2. `docs/intake/`** — if it exists and no files were specified
-**3. Product docs:** `docs/product/product-model.md` (promise, users, positioning if present), `docs/product/assumptions.md` (existing distribution rows)
+**3. Product docs:** `docs/product/product-model.md` (promise, users, positioning if present), `docs/product/assumptions.md` (existing distribution rows), `docs/product/positioning.md` (enterprise: a chosen Beachhead fills Beachhead ICP — copy it, don't re-ask; its Narrative replaces Messaging for direct sales)
 **4. Money:** `docs/product/business-model.md` — CAC ceiling (LTV ÷ 3), required trials/month, ARPU. These constrain which channels are allowed.
 **5. Evidence:** latest `docs/specs/*-critique.md` (landscape, where users talk), `docs/research/*-synthesis.md` (where interviewees found tools, their words for the pain)
 **6. Post-launch:** `docs/specs/*-launch.md` Results (which channels were tried, numbers), `docs/product/journeys/*-telemetry.md`

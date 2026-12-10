@@ -21,6 +21,7 @@ Draws on: *Traction* (Weinberg & Mares) bullseye framework; "do things that don'
 
 - Product promise and primary users (`docs/product/product-model.md`)
 - Optional: `docs/product/business-model.md` (CAC ceiling, trials/month needed), critique landscape, interview synthesis (users' words, how they find tools), launch Results (post-launch)
+- `docs/product/positioning.md` (enterprise track, `product:position`): when its Beachhead is chosen, copy segment × use case and reference community into Beachhead ICP and don't re-ask Q1. Its Narrative replaces pro Q7's messaging for direct sales.
 
 ## Traction channels (for the bullseye)
 
@@ -39,7 +40,7 @@ Produce: Beachhead ICP, Watering Holes, one Inner-Ring Channel, First 10 Custome
 ## Pro version (add 5 questions)
 
 6. **Bullseye:** brainstorm one idea per traction channel (outer ring) → which 3–5 are plausible for this beachhead (middle ring) → which 1–2 do you test now (inner ring)? For each middle-ring channel: cost, time to signal, CAC fit.
-7. **Messaging:** pain-led headline, three proof points, top three objections with answers, and the "instead of [alternative]" line.
+7. **Messaging:** pain-led headline, three proof points, top three objections with answers, and the "instead of [alternative]" line. (Selling to organisations? The sales narrative lives in `product:position narrative` — recipe 32.)
 8. **What's your offer for the first 10?** Concierge onboarding, founding-member price, done-for-you setup, direct line to the founder.
 9. **How many hours a week go to distribution** vs building? (Heuristic once an MVP exists: at least half.)
 10. **For each inner-ring channel: what result, in how many days, means it works?** These become smoke tests for `product:experiment`.

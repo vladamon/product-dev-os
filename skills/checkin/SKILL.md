@@ -36,6 +36,7 @@ Gather everything before asking anything. Skip any source that doesn't exist, si
 **6. MVP exists?** Yes if any `docs/specs/*-launch.md` exists or the newest plan is fully checked. Otherwise ask once. This drives the user-facing commitment rule.
 **7. Git:** `git log --since='7 days ago' --oneline` — commit count and subjects. Skip if not a git repo.
 **8. New-idea itch:** sibling project directories in `..` whose first commit is within the last 14 days, or a `docs/ideas/*-ideation.md` in `..` dated within 14 days.
+**9. Proximate objective (enterprise):** if `docs/product/positioning.md` exists, read the Kernel's proximate objective (count and date) and the Pitch log advances since the last check-in. Report progress against the objective; past its date with the count unmet → name it like a missed kill criterion (ENT-RULE-42).
 
 ## Step 3: Show context summary
 
