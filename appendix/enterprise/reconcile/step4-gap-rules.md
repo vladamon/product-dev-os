@@ -26,7 +26,7 @@ counter-evidence against the positioning or the segment, recorded in `assumption
 away.
 - Source: "rather than relying primarily on objection-handling techniques" (17-spin-selling.md:934, `R+A`); "A
   legitimate objection can reveal that the product, positioning or target segment is fundamentally unsuitable"
-  (17-spin-selling.md:949, `H`).
+  (17-spin-selling.md:956, `H`).
 - Home: new §Pitch; recipe 30 mandate 4 (adversarial pass). Evidence: a stated objection is L2. It becomes L3 once
   tied to an episode ("we lost a quarter on the last tool because…").
 - Confidence: **Experimental**. One book with an extended-author label; the counter-evidence half is harness text.
