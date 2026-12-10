@@ -33,7 +33,8 @@ OPTIONAL — 22 Working Backwards.
 unticked. Sections A–H: 30 rules (`DOC-SD-001` … `DOC-PD-003`, 3 per domain), 9 anti-patterns (`ANT-001…009`), evidence
 classes E0–E5 with minimum class per claim type, interpretation and decision rules, Rumelt/Dunford/Moore/Play Bigger
 boundaries, gaps, inventory. No inline citations (the report has none); provenance is author names plus concept IDs,
-and all 39 cited concept IDs resolve, but only to the Obviously Awesome (`OA-`) and Rumelt (`GSBS-`) extractions.
+and every cited concept ID resolves: `OA-`, `GSBS-` and `CTC-` into the Obviously Awesome, Rumelt and Moore extractions;
+`CC-`, `SPIN-`, `SP-`, `PB-`, `VPD-` and `WB-` only into the v2 synthesis (second-hand). See `reconcile/step1-ids-and-evidence.md`.
 
 Before it becomes canon, fix:
 - **Calibration:** all 30 rules are High confidence and 29 are "Source-derived", including ones labelled
