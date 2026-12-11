@@ -42,7 +42,7 @@ carlvellotti/carls-product-os, ai-pm-os, Superpowers, GTD-style systems)?
 3. **Maintenance cost is near zero** (markdown read by an agent), so the usual
    "buy to avoid maintenance" argument doesn't apply.
 
-The two advisors quoted in `EXPAND_INTO_PRODUCT_OS.md` independently reached the same
+The two advisors quoted in `origins/EXPAND_INTO_PRODUCT_OS.md` independently reached the same
 conclusion: keep the spine yours, treat the others as libraries, steal narrowly.
 
 ## The risk I'm guarding against
@@ -105,7 +105,7 @@ badly), two options, decided then:
 - **A — compose GitHub Spec Kit:** hand the build file's execution brief to
   `/speckit.plan → tasks → implement`. Zero maintenance, GitHub-maintained.
 - **B — build `product:build-plan` in-house** (already specced in
-  `EXPAND_INTO_PRODUCT_OS.md`): same language, gates, artifact conventions, and
+  `origins/EXPAND_INTO_PRODUCT_OS.md`): same language, gates, artifact conventions, and
   tiers as the rest of the OS — one spine, no impedance mismatch between a
   foreign spec format and our pitch/screen-spec artifacts.
 

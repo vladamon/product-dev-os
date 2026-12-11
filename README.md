@@ -45,6 +45,29 @@ Five layers:
 - **Conventions** — [`docs/conventions.md`](docs/conventions.md): the companion map, the canonical assumption map, the artifact map, gates, and the research and honesty protocols every skill follows.
 - **Playbooks** — [`docs/playbooks.md`](docs/playbooks.md): situation → skill sequence.
 
+## Docs map
+
+This repo's `docs/` is the plugin's own documentation. (In a project where you *use* the plugin, `docs/` is where skills write their artifacts — see [Artifacts](#artifacts).)
+
+**Using it**
+
+| Page | Read it when |
+|---|---|
+| [`docs/getting-started.md`](docs/getting-started.md) | You're new: install, where it writes, the three common uses |
+| [`docs/plugin-vs-plain-chat.md`](docs/plugin-vs-plain-chat.md) | You doubt it beats a plain chat — when it pays off, what it costs |
+| [`docs/playbooks.md`](docs/playbooks.md) | You have a situation and want the exact skill sequence |
+| [`docs/learning.md`](docs/learning.md) | You want to learn the books or argue a decision with `product:spar` |
+| [`docs/guides/`](docs/guides/) | You're setting up client field discovery with a partner (HTML / PDF) |
+
+**Changing it**
+
+| Page | What it holds |
+|---|---|
+| [`docs/conventions.md`](docs/conventions.md) | The contract every skill, recipe and artifact follows — read before adding or changing a skill |
+| [`docs/notes/`](docs/notes/) | Dated decisions; [`origins/`](docs/notes/origins/) keeps the brainstorming conversations the project started from |
+| [`docs/superpowers/`](docs/superpowers/) | Design specs and implementation plans |
+| [`docs/os-usage-log.md`](docs/os-usage-log.md) | Which skills are load-bearing — evidence for demoting or cutting them |
+
 ## The companion map
 
 | # | Stage | Question | Skills |

@@ -47,7 +47,7 @@ scripts/         ← usage logger (log path from PRODUCT_OS_USAGE_LOG); check-co
 skills/          ← one directory per skill: skills/<name>/SKILL.md (frontmatter name = short name)
 recipes/         ← knowledge base — authoritative process docs read by skills (00–33, 03b; 30 = discovery doctrine rulebook; 31 = enterprise positioning doctrine rulebook; 33 = sparring over the book library)
 templates/       ← living-document templates filled in by skills
-docs/            ← conventions.md (contract), playbooks.md (situations), getting-started.md (new users: the three common uses), plugin-vs-plain-chat.md (when it pays off, what it costs), learning.md (how to learn with product:spar), notes/ (decisions), superpowers/specs/ (designs)
+docs/            ← conventions.md (contract), playbooks.md (situations), getting-started.md (new users: the three common uses), plugin-vs-plain-chat.md (when it pays off, what it costs), learning.md (how to learn with product:spar), guides/ (field-discovery setup), notes/ (decisions; notes/origins/ = founding brainstorm transcripts), superpowers/ (designs, plans), os-usage-log.md (usage evidence). Map for readers: README "Docs map"
 ```
 
 ## Tracks
