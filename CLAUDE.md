@@ -43,7 +43,7 @@ Gated skills run a Step 0 prerequisite check and refuse with a specific "run X f
 ```
 .claude-plugin/  ← plugin.json + marketplace.json (plugin "product", marketplace "product-dev-os-local")
 hooks/           ← hooks.json — PostToolUse on Skill → scripts/log-skill-usage.sh
-scripts/         ← usage logger (log path from PRODUCT_OS_USAGE_LOG); check-conformance.sh — run before committing a skill, recipe or conventions change; build-library-catalog.py — regenerate appendix/catalog.md after book summaries change
+scripts/         ← usage logger (log path from PRODUCT_OS_USAGE_LOG); check-conformance.sh — run before committing a skill, recipe or conventions change; build-library-catalog.py — regenerate appendix/catalog.md after book summaries change; update-plugin.sh — after a commit: update the installed plugin and delete old cache folders
 skills/          ← one directory per skill: skills/<name>/SKILL.md (frontmatter name = short name)
 recipes/         ← knowledge base — authoritative process docs read by skills (00–33, 03b; 30 = discovery doctrine rulebook; 31 = enterprise positioning doctrine rulebook; 33 = sparring over the book library)
 templates/       ← living-document templates filled in by skills

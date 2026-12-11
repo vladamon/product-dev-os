@@ -380,7 +380,7 @@ claude plugin marketplace update product-dev-os-local
 claude plugin update product@product-dev-os-local
 ```
 
-Then start a new session. Installed plugins run from a cache copy keyed by the git commit, so `git pull` alone does not change what Claude Code loads. (`plugin.json` intentionally has no `version` field — pinning one would freeze the cache until someone bumps it.)
+Or, from the repo, `scripts/update-plugin.sh`: the same two updates, then it deletes cache folders of old versions that no plugin config refers to (`--dry-run` lists them first). Then start a new session. Installed plugins run from a cache copy keyed by the git commit, so `git pull` alone does not change what Claude Code loads. (`plugin.json` intentionally has no `version` field — pinning one would freeze the cache until someone bumps it.)
 
 ### Moving an existing install to another clone
 
