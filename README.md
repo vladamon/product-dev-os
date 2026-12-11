@@ -6,6 +6,8 @@ It interviews you, researches the market, reads your codebase, and writes short 
 
 ## Quick Start
 
+**New here?** Read [`docs/getting-started.md`](docs/getting-started.md) first: install, where it writes, how to talk to it, and the three common uses (judge an idea · decide what to sell and to whom · think it through or learn), each with the command and what you get.
+
 **Tell it your situation:**
 
 ```
@@ -37,9 +39,9 @@ It matches your words to one of 22 [playbooks](docs/playbooks.md) and gives you 
 
 Five layers:
 
-- **Skills** (23) — runners that interview you, read context, and write artifacts. Each gated skill refuses to run when upstream work is missing, so the sequence is enforced by structure, not willpower.
-- **Recipes** (30) — the authoritative process: what to ask, what good output looks like, what "done" means. Improving a recipe improves its skill.
-- **Templates** (9) — the shape of living documents.
+- **Skills** (24) — runners that interview you, read context, and write artifacts. Each gated skill refuses to run when upstream work is missing, so the sequence is enforced by structure, not willpower.
+- **Recipes** (35) — the authoritative process: what to ask, what good output looks like, what "done" means. Improving a recipe improves its skill.
+- **Templates** (11) — the shape of living documents.
 - **Conventions** — [`docs/conventions.md`](docs/conventions.md): the companion map, the canonical assumption map, the artifact map, gates, and the research and honesty protocols every skill follows.
 - **Playbooks** — [`docs/playbooks.md`](docs/playbooks.md): situation → skill sequence.
 
@@ -375,6 +377,7 @@ Open any project and run `product:next`. You should get a status report (or "No 
 ```bash
 cd ~/tools/product-dev-os && git pull
 claude plugin marketplace update product-dev-os-local
+claude plugin update product@product-dev-os-local
 ```
 
 Then start a new session. Installed plugins run from a cache copy keyed by the git commit, so `git pull` alone does not change what Claude Code loads. (`plugin.json` intentionally has no `version` field — pinning one would freeze the cache until someone bumps it.)
