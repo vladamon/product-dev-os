@@ -55,7 +55,7 @@ Five layers:
 | 8 | Build | Ready? In what order? | `build` · `plan` |
 | 9 | Launch | Safe to ship? Who hears about it? | `launch` · `measure` |
 | 10 | Learn | Did it work? Keep going? | `reflect` · `pmf` |
-| ∞ | Always | Where am I? Am I on track? | `next` · `checkin` |
+| ∞ | Always | Where am I? Am I on track? | `next` · `checkin` · `spar` |
 
 Stages order concerns; they are not a mandatory pipeline. Enter wherever you are.
 
@@ -141,6 +141,8 @@ Where a skill has more than one mode, every mode is shown. "Pro adds" marks what
 **`product:next`** — Status: stage, gaps behind it, overdue decisions (kill dates, overrun experiments, unrecorded launches, due PMF reviews), and the next command. Situation mode: `product:next "<situation>"` → playbook. Read-only.
 
 **`product:checkin`** — Weekly, ~10 min. Last week's commitments vs evidence, the one number, energy, and ≤3 verifiable commitments for next week (at least one user-facing once an MVP exists). Escalations are stated, not suggested: 3 missed weeks → `product:triage`; low energy two weeks running → cut scope or take a break. Pro adds the time split, the kill-criteria check, and pattern detection over the last 4 check-ins (building instead of selling, polishing without users, new-idea itch, appetite overrun, repeat miss, low energy). → `docs/checkins/YYYY-MM-DD-checkin.md`
+
+**`product:spar`** — A sparring partner over the 22 book summaries in `appendix/`, for you and for teammates who haven't read them. It reads your project first, the OS rules second, the books third. `spar`: states your position at its strongest, then argues the other side with the author who'd disagree most. `ask`: a cited answer, with what the evidence doesn't settle. `learn`: a concept in plain words, applied to your project, with where to read it. One concept and one question per turn; every claim labelled as the author's, the extractor's, your files' or its own view. Never decides; writes a session note only on `save`. → `docs/research/spar/` (on save)
 
 ### 0 · Choose
 
@@ -242,7 +244,7 @@ product:field prep → [product:field rehearse] → [talk to them; product:field
 [evidence: product:field or product:interview] → product:discover using <synthesis> → product:position kernel → product:position beachhead → product:position position → product:position narrative → product:experiment (live pitch test) → [conversations; product:position record after each] → product:experiment record
 ```
 
-**Any time:** `product:next` · `product:checkin` weekly · `product:triage` across projects
+**Any time:** `product:next` · `product:checkin` weekly · `product:triage` across projects · `product:spar` to argue or learn
 
 Every track passes the gates in order. Two legal shortcuts: a high-risk assumption not worth testing can be waived instead of tested (`Verdict: waived — <reason>` in the assumption map), and `spec` can be skipped when the pitch says "No new screens". The matching playbooks carry the gate notes.
 
@@ -250,11 +252,11 @@ Every track passes the gates in order. Two legal shortcuts: a high-risk assumpti
 
 ## Scenario playbooks
 
-[`docs/playbooks.md`](docs/playbooks.md) — 21 situations, each an exact sequence that passes every gate:
+[`docs/playbooks.md`](docs/playbooks.md) — 22 situations, each an exact sequence that passes every gate:
 
 | Before building | While building | Launching & after |
 |---|---|---|
-| No idea yet · Client discovery · Enterprise positioning · Judge an idea · Handed-over idea · New idea, full · Money questions · Fast MVP · Portfolio overload | Stack decision · Unfocused build · Build execution · Legacy replacement | Pre-launch tightening · Public launch · Close the loop · Nobody came · Fit or quit · Feedback flood · Stuck · Reorientation |
+| No idea yet · Client discovery · Enterprise positioning · Judge an idea · Handed-over idea · New idea, full · Money questions · Fast MVP · Portfolio overload | Stack decision · Unfocused build · Build execution · Legacy replacement | Pre-launch tightening · Public launch · Close the loop · Nobody came · Fit or quit · Feedback flood · Stuck · Reorientation · Spar on a decision |
 
 Plus [**Stack profiles**](docs/playbooks.md#stack-profiles-seeding-from-arche-ui): the deployment rubric `product:stack` picks hosting from, and when to seed a Next.js frontend from the arche-ui companion repo instead of designing its architecture from scratch.
 
@@ -298,7 +300,7 @@ docs/product/     living: product-model, assumptions, audit, glossary, informati
                   business-model, go-to-market, positioning, architecture, journeys/, journeys/*-telemetry
 docs/specs/       point-in-time: critique, experiment, pitch, build, plan, launch, retro, pmf
 docs/screens/     living screen specs
-docs/research/    interview kits and syntheses; field/<engagement>/ for field discovery
+docs/research/    interview kits and syntheses; field/<engagement>/ for field discovery; spar/ for saved sparring
 docs/checkins/    weekly check-ins
 docs/intake/      yours — read by skills, never written (interview material in intake/interviews/)
 docs/ideas/, docs/triage/   written in the folder where you run ideate/triage

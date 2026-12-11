@@ -21,7 +21,7 @@ Every skill belongs to exactly one stage. `product:next` routes by stage; `docs/
 | 8 | Build | `build` | Ready? In what order? | `build`, `plan` |
 | 9 | Launch | `launch` | Is it safe to ship, and who hears about it? | `launch`, `measure` |
 | 10 | Learn | `learn` | Did it work? Keep going? | `reflect` (feature), `pmf` (product) |
-| ∞ | Always | `always` | Where am I? Am I on track? | `next` (navigator), `checkin` (weekly) |
+| ∞ | Always | `always` | Where am I? Am I on track? | `next` (navigator), `checkin` (weekly), `spar` (argue, ask, learn from the book library) |
 
 Stages are an ordering of *concerns*, not a mandatory pipeline. Gates enforce only the dependencies that would otherwise produce fiction (e.g. shaping without a model).
 
@@ -215,6 +215,7 @@ Escape `|` inside cells as `\|`.
 | `docs/research/field/<engagement>/live/YYYY-MM-DD-<P#>-live.md` | point-in-time (appended during the session) | — | field (live) | field (debrief) |
 | `docs/research/field/<engagement>/sessions/YYYY-MM-DD-<S##>-<P#>.md` | point-in-time | `field-session` | field (debrief) | field (synthesize) |
 | `docs/research/field/<engagement>/YYYY-MM-DD-synthesis.md` | point-in-time | `field-synthesis` | field (synthesize) | discover, critique, experiment, next |
+| `docs/research/spar/YYYY-MM-DD-<topic>.md` | point-in-time, only on `save` | `spar-session` | spar | the founder and teammates |
 | `docs/specs/YYYY-MM-DD-<slug>-critique.md` | point-in-time | `idea-critique` | critique | discover, experiment, model, next, checkin |
 | `docs/specs/YYYY-MM-DD-<slug>-experiment.md` | point-in-time (Results, Verdict, What this changes + status/verdict/ran/concluded filled by `record`) | `experiment` | experiment | shape, next, checkin |
 | `docs/specs/YYYY-MM-DD-<slug>-pitch.md` | point-in-time | `shaped-pitch` | shape | spec, build, measure, reflect |

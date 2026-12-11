@@ -37,6 +37,7 @@ Every sequence respects the Step 0 gates: followed in order, no playbook needs `
 | **Any time** | |
 | "I'm stuck, lost momentum, or keep building instead of selling" | [19. Stuck](#19-stuck) |
 | "Where was I?" | [8. Reorientation](#8-reorientation) |
+| "Argue this decision with me" · "my co-founder hasn't read these books" · "what would Moore say about this?" | [22. Spar on a decision](#22-spar-on-a-decision) |
 | "Starting a new frontend codebase — want proven architecture, not a blank page" | [Stack profiles](#stack-profiles-seeding-from-arche-ui) |
 
 ---
@@ -409,6 +410,25 @@ Run `product:next`. Read-only, writes nothing, safe any time. Reports stage, gap
 
 ---
 
+## 22. Spar on a decision
+
+**Situation:** A decision is open and the team argues from instinct: enterprise or small teams, one value proposition or several, a new category name. Or a teammate hasn't read the books the OS is built on and wants to understand why it pushes what it pushes.
+
+| Step | Run | Why | Recipes |
+|---|---|---|---|
+| 1 | `product:spar "<the position>" using <notes, memory, meeting docs>` | Argues it both ways from your files, the rules and the books; one concept per turn | 33 |
+| 2 | `product:spar learn "<concept>" as new` for a teammate | Plain words, applied to your project, where to read | 33 |
+| 3 | `save` at the end | A session note teammates can read: where it ended, concepts, open questions | 33 |
+| 4 | The handoff it names (`product:interview prep`, `product:experiment`, `product:position`) | Arguments don't settle demand; evidence does | 21, 03b, 32 |
+
+**Stop condition:** the open question is named and handed to a skill that gathers evidence.
+
+**Notes**
+- It never decides and never marks an assumption validated; the decision stays with the team.
+- Library outside the plugin (e.g. a private repo): set `PRODUCT_OS_LIBRARY` to its root (the folder with `library.md`).
+
+---
+
 ## Stack profiles: seeding from arche-ui
 
 For frontend projects there is a companion repo — **arche-ui**
@@ -477,6 +497,7 @@ skills and run `review-changes` on the diff before handing back.
 |---|---|---|---|---|
 | ∞ | `product:next` | — | none (read-only) | nothing |
 | ∞ | `product:checkin` | 28 | none | `docs/checkins/YYYY-MM-DD-checkin.md` |
+| ∞ | `product:spar` | 33 | none | nothing; on `save` `docs/research/spar/YYYY-MM-DD-<topic>.md` |
 | 0 | `product:ideate` | 19 | none (entry point) | `docs/ideas/YYYY-MM-DD-ideation.md` (in cwd) |
 | 0 | `product:triage` | 18 | ≥2 projects in scan root | `docs/triage/YYYY-MM-DD-triage.md` (in cwd) |
 | 1 | `product:discover` | 01, 02, 03 | none (entry point) | `product-model.md` (seed), `assumptions.md` |

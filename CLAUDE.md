@@ -8,12 +8,13 @@ A globally-installed Claude Code plugin (`product`) that acts as a solo-founder 
 
 When the user invokes a `product:*` skill, load and follow `skills/<name>/SKILL.md`.
 
-Gated skills run a Step 0 prerequisite check and refuse with a specific "run X first" message when upstream artifacts are missing. `--skip-gate` overrides; every gated skill then writes `gate_override: true` into the artifact frontmatter and a `Gate skipped — …` note. Entry points (`ideate`, `discover`, `audit`, `critique`, `checkin`, `next`, `field prep`) have no gate.
+Gated skills run a Step 0 prerequisite check and refuse with a specific "run X first" message when upstream artifacts are missing. `--skip-gate` overrides; every gated skill then writes `gate_override: true` into the artifact frontmatter and a `Gate skipped — …` note. Entry points (`ideate`, `discover`, `audit`, `critique`, `checkin`, `next`, `spar`, `field prep`) have no gate.
 
 | Stage | Skill | When to use |
 |-------|-------|-------------|
 | ∞ | `product:next` | Where am I / what next — or `product:next "<situation>"` to route a situation to a playbook |
 | ∞ | `product:checkin` | Weekly accountability — commitments vs evidence, one number, avoidance and burnout patterns |
+| ∞ | `product:spar` | Sparring partner — `spar` (argue a position both ways) · `ask` (cited answer) · `learn` (a concept, applied to the project). Reads project → rules → 22-book library; teaches one concept per turn; never decides, writes only on `save` |
 | 0 Choose | `product:ideate` | Want to start something but have no idea (or a pile of vague ones) |
 | 0 Choose | `product:triage` | Several projects compete — pick one focus, name kill candidates |
 | 1 Understand | `product:discover` | New idea — brief, canonical assumption map, evidence level |
@@ -42,9 +43,9 @@ Gated skills run a Step 0 prerequisite check and refuse with a specific "run X f
 ```
 .claude-plugin/  ← plugin.json + marketplace.json (plugin "product", marketplace "product-dev-os-local")
 hooks/           ← hooks.json — PostToolUse on Skill → scripts/log-skill-usage.sh
-scripts/         ← usage logger (log path from PRODUCT_OS_USAGE_LOG); check-conformance.sh — run before committing a skill, recipe or conventions change
+scripts/         ← usage logger (log path from PRODUCT_OS_USAGE_LOG); check-conformance.sh — run before committing a skill, recipe or conventions change; build-library-catalog.py — regenerate appendix/catalog.md after book summaries change
 skills/          ← one directory per skill: skills/<name>/SKILL.md (frontmatter name = short name)
-recipes/         ← knowledge base — authoritative process docs read by skills (00–32, 03b; 30 = discovery doctrine rulebook; 31 = enterprise positioning doctrine rulebook)
+recipes/         ← knowledge base — authoritative process docs read by skills (00–33, 03b; 30 = discovery doctrine rulebook; 31 = enterprise positioning doctrine rulebook; 33 = sparring over the book library)
 templates/       ← living-document templates filled in by skills
 docs/            ← conventions.md (contract), playbooks.md (situations), notes/ (decisions), superpowers/specs/ (designs)
 ```
@@ -83,11 +84,11 @@ product:field prep → [rehearse] → [conversation, optional live copilot] → 
 [evidence: product:field (enterprise engagement) or product:interview] → product:discover using <synthesis> → product:position kernel → product:position beachhead → product:position position → product:model / product:gtm (copy fields) → product:position narrative → product:experiment (live pitch test) → [qualified conversations; product:position record after each] → product:experiment record
 ```
 
-**Always:** `product:next` · `product:checkin` (weekly) · `product:triage` (portfolio)
+**Always:** `product:next` · `product:checkin` (weekly) · `product:triage` (portfolio) · `product:spar` (argue or learn with the books)
 
 ## Scenario Playbooks
 
-When the user describes a **situation** rather than naming a skill ("my friend has an idea", "I'm meeting a client — is there a product in their business?", "I sell to companies — how do I position this?", "launched and nobody came", "not sure it's working", "stuck", "too many feature requests", "what stack", "no idea what to build"), consult `docs/playbooks.md` — it maps 21 situations to exact skill sequences that pass every gate without `--skip-gate`. `product:next "<situation>"` does the matching.
+When the user describes a **situation** rather than naming a skill ("my friend has an idea", "I'm meeting a client — is there a product in their business?", "I sell to companies — how do I position this?", "launched and nobody came", "not sure it's working", "stuck", "too many feature requests", "what stack", "no idea what to build", "argue this with me"), consult `docs/playbooks.md` — it maps 22 situations to exact skill sequences that pass every gate without `--skip-gate`. `product:next "<situation>"` does the matching.
 
 ## Depth Tiers
 
@@ -120,7 +121,7 @@ Skills write into the **current project's** `docs/` tree (full map: `docs/conven
 - `docs/product/` — living documents: product model, assumptions, audit, glossary, IA, business model, go-to-market, positioning (enterprise), architecture, journeys, telemetry
 - `docs/specs/` — point-in-time decisions (date-prefixed): critique, experiment, pitch, build, plan, launch, retro, pmf
 - `docs/screens/` — screen specifications
-- `docs/research/` — interview kits and syntheses; `docs/research/field/<engagement>/` — field engagements (engagement, card, live logs, session debriefs, syntheses)
+- `docs/research/` — interview kits and syntheses; `docs/research/field/<engagement>/` — field engagements (engagement, card, live logs, session debriefs, syntheses); `docs/research/spar/` — saved sparring sessions
 - `docs/checkins/` — weekly check-ins
 - `docs/ideas/`, `docs/triage/` — written in the cwd, outside any single project
 - `docs/intake/` — user-managed drop zone (read by skills, never written by skills); `docs/intake/interviews/` for notes, transcripts, tickets, feature requests
