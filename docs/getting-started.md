@@ -10,6 +10,9 @@ your project, and writes a short document into that project's `docs/` folder. Th
 order things should happen in (evidence before positioning, positioning before features) and refuse
 to skip steps: that refusal is most of the value. It can also tell you to stop.
 
+**Is it worth it over a plain Claude chat?** Sometimes not. [plugin-vs-plain-chat.md](plugin-vs-plain-chat.md)
+says when it pays off, what it costs, and what you'd miss.
+
 ## Install (once)
 
 ```bash

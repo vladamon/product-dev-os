@@ -6,7 +6,7 @@ It interviews you, researches the market, reads your codebase, and writes short 
 
 ## Quick Start
 
-**New here?** Read [`docs/getting-started.md`](docs/getting-started.md) first: install, where it writes, how to talk to it, and the three common uses (judge an idea · decide what to sell and to whom · think it through or learn), each with the command and what you get.
+**New here?** Read [`docs/getting-started.md`](docs/getting-started.md) first: install, where it writes, how to talk to it, and the three common uses (judge an idea · decide what to sell and to whom · think it through or learn), each with the command and what you get. Unsure it beats a plain chat? [`docs/plugin-vs-plain-chat.md`](docs/plugin-vs-plain-chat.md) is the honest comparison.
 
 **Tell it your situation:**
 
