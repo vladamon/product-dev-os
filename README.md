@@ -4,6 +4,8 @@ A companion for solo builders, indie hackers, and aspiring founders — from "I 
 
 It interviews you, researches the market, reads your codebase, and writes short artifacts into your project's `docs/`. It tells you what to do next — and, when the evidence says so, that you should stop.
 
+> **Status: personal tool, use with caution.** I built this for my own solo projects. The B2B parts (`product:position`, `product:field`) are recent and not yet battle-tested. Treat its output as a starting point to argue with, not an answer, and report what breaks. Run it in a private folder: it writes your customers, assumptions and strategy into that folder's `docs/`.
+
 ## Quick Start
 
 **New here?** Read [`docs/getting-started.md`](docs/getting-started.md) first: install, where it writes, how to talk to it, and the three common uses (judge an idea · decide what to sell and to whom · think it through or learn), each with the command and what you get. Unsure it beats a plain chat? [`docs/plugin-vs-plain-chat.md`](docs/plugin-vs-plain-chat.md) is the honest comparison.
