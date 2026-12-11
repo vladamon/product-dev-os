@@ -13,7 +13,8 @@ turn from the book library, and keeps every claim checkable. It reads the projec
 books third (the order the 2026-12-11 comparison showed matters). It decides nothing and writes nothing unless
 asked.
 
-Read `recipes/33-sparring.md` for the authoritative process. The library's entry point is `library.md` at the
+Read `recipes/33-sparring.md` for the authoritative process. When the user asks how to learn with it, point to
+`docs/learning.md`. The library's entry point is `library.md` at the
 library root.
 
 ## Contract

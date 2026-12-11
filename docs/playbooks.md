@@ -425,6 +425,7 @@ Run `product:next`. Read-only, writes nothing, safe any time. Reports stage, gap
 
 **Notes**
 - It never decides and never marks an assumption validated; the decision stays with the team.
+- Learning for yourself, not only for a decision: [`docs/learning.md`](learning.md) (commands, loop, reading order).
 - Library outside the plugin (e.g. a private repo): set `PRODUCT_OS_LIBRARY` to its root (the folder with `library.md`).
 
 ---

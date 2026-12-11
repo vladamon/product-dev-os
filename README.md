@@ -14,7 +14,7 @@ product:next "launched two weeks ago, 3 signups"
 product:next "I keep building and can't decide what the product is"
 ```
 
-It matches your words to one of 19 [playbooks](docs/playbooks.md) and gives you the exact sequence, adjusted for what already exists in the project.
+It matches your words to one of 22 [playbooks](docs/playbooks.md) and gives you the exact sequence, adjusted for what already exists in the project.
 
 **Or start directly:**
 
@@ -27,6 +27,9 @@ It matches your words to one of 19 [playbooks](docs/playbooks.md) and gives you 
 | Improving a product that exists | `product:audit` |
 | Returning after a break | `product:next` |
 | Stuck or drifting | `product:checkin` |
+| Arguing a decision, or learning the books | `product:spar "<position>"` · `product:spar learn "<concept>" as new` → [learning guide](docs/learning.md) |
+
+**Learning, not only building:** [`docs/learning.md`](docs/learning.md) is the one page to come back to: the commands, the learn → use → debrief → argue loop, and a reading order through the 22 books.
 
 ---
 
@@ -132,7 +135,7 @@ Drop briefs, notes, transcripts, tickets, exports there (interview material in `
 
 ---
 
-## The 22 skills
+## The 24 skills
 
 Where a skill has more than one mode, every mode is shown. "Pro adds" marks what a `lite` run leaves `[deferred]`.
 
